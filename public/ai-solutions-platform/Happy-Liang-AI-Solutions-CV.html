@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en" data-mode="full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIANG Yee Ching (Happy) — AI Solutions &amp; Platform Engineer</title>
+<meta name="description" content="CV of LIANG Yee Ching (Happy), AI Solutions &amp; Platform Engineer in Hong Kong.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fcfcfb">
+<link rel="icon" type="image/svg+xml" href="https://happyliang12.github.io/cv/favicon.svg">
+<style>
+:root {
+  --bg: #fcfcfb;
+  --surface: #ffffff;
+  --text: #16171a;
+  --muted: #5f6368;
+  --line: #e3e4e5;
+  --line-strong: #c8cbce;
+  --accent: #2c5f4f;
+  --accent-soft: #f2f4f3;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --max: 1320px;
+  --pad: clamp(24px, 4.5vw, 64px);
+  --header-h: 76px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 24px); background: var(--bg); }
+body { margin: 0; color: var(--text); background: var(--bg); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--accent); color: var(--surface); }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { cursor: pointer; }
+img, svg { max-width: 100%; }
+.mono { font-family: var(--mono); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.skip { position: fixed; left: -9999px; top: 12px; background: var(--text); color: var(--surface); padding: 12px 18px; z-index: 100; font-size: 14px; border-radius: 6px; }
+.skip:focus { left: 16px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+main:focus, h3[tabindex="-1"]:focus { outline: none; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+
+.top { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top-inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); height: var(--header-h); display: flex; align-items: center; gap: 26px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-family: var(--mono); font-size: 10px; letter-spacing: .075em; text-decoration: none; white-space: nowrap; }
+.brand-short { display: none; }
+.brand-mark { position: relative; width: 22px; height: 22px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 3px; transform: rotate(-8deg); transition: transform .6s var(--ease); }
+.brand-mark span { background: var(--accent); border-radius: 50% 50% 2px 50%; }
+.brand-mark span:nth-child(2) { opacity: .45; transform: rotate(90deg); }
+.brand-mark span:nth-child(3) { opacity: .65; transform: rotate(-90deg); }
+.brand-mark span:nth-child(4) { opacity: .85; transform: rotate(180deg); }
+.brand:hover .brand-mark { transform: rotate(0); }
+.nav { display: flex; align-items: center; gap: 20px; margin-left: auto; }
+.nav a { position: relative; display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; color: var(--muted); text-decoration: none; white-space: nowrap; transition: color .2s; }
+.nav a[href="#decomposer"] { display: none; }
+.nav a::after { content: ""; position: absolute; bottom: 7px; height: 1px; left: 0; right: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease); }
+.nav a:hover, .nav a[aria-current] { color: var(--accent); }
+.nav a:hover::after, .nav a[aria-current]::after { transform: scaleX(1); }
+.top-actions { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+.mode-toggle { border: 1px solid var(--line-strong); border-radius: 24px; background: transparent; min-height: 44px; padding: 0 14px; display: inline-flex; align-items: center; gap: 7px; font-size: 12px; transition: background .3s, border-color .3s, color .3s; }
+.mode-toggle:hover { background: var(--accent-soft); border-color: var(--accent); }
+.minimal-icon { width: 17px; height: 17px; }
+.mode-toggle[aria-pressed="true"] { color: var(--surface); background: var(--text); border-color: var(--text); }
+.cv-link { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; min-width: 44px; font-size: 12px; text-decoration: none; }
+.cv-link svg { width: 16px; height: 16px; transition: transform .3s var(--ease); }
+.cv-link:hover { color: var(--accent); }
+.cv-link:hover svg { transform: translateY(2px); }
+.nav-menu { display: none; width: 44px; height: 44px; padding: 11px; border: 0; border-radius: 50%; background: transparent; }
+.nav-menu:hover { background: var(--accent-soft); }
+.nav-menu svg { display: block; width: 22px; height: 22px; }
+
+.hero { padding: clamp(46px, 6vw, 78px) 0 0; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(36px, 4.6vw, 68px); align-items: center; }
+.hero-copy { max-width: 560px; padding-bottom: 12px; }
+.kicker { color: var(--muted); margin: 0 0 28px; font-size: 10px; letter-spacing: .07em; }
+.kicker::before { content: ""; display: inline-block; vertical-align: middle; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); margin: 0 11px 2px 0; }
+.kicker-divider { color: var(--line-strong); margin: 0 6px; }
+.rise { animation: rise .9s var(--ease) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+h1 { font-size: clamp(46px, 4.7vw, 64px); line-height: 1.08; letter-spacing: -.052em; font-weight: 500; margin: 0 0 28px; }
+.hero-emphasis { font: inherit; letter-spacing: inherit; color: inherit; }
+.hero-line-break { display: none; }
+.lede { max-width: 51ch; font-size: 15.5px; line-height: 1.85; color: var(--muted); margin: 0 0 24px; text-wrap: pretty; }
+.avail { font-size: 13px; color: var(--muted); margin: 0 0 24px; }
+.actions { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.text-link { display: inline-flex; align-items: center; min-height: 44px; padding: 5px 0; font-size: 14px; font-weight: 500; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 7px; text-decoration-thickness: 1px; transition: color .25s, text-decoration-color .25s; background: none; border: 0; font-family: var(--sans); cursor: pointer; text-align: left; }
+.text-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.text-link.primary { color: var(--accent); text-decoration-color: var(--accent); }
+.text-link .arrow { display: inline-block; margin-left: 10px; transition: transform .35s var(--ease); }
+.text-link:hover .arrow { transform: translate(2px, 2px); }
+
+.hero-scene { margin: 0; min-width: 0; align-self: center; }
+.scene-frame { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 16px 42px -32px rgba(0,0,0,.16); overflow: hidden; }
+.scene-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 22px 0; color: var(--muted); font-size: 11px; }
+.scene-heading .mono { color: var(--accent); font-size: 10px; }
+.scene-heading-dot { padding: 0 5px; }
+.scene-canvas { position: relative; height: clamp(340px, 27vw, 388px); min-height: 340px; overflow: clip; isolation: isolate; }
+.scene-canvas canvas { display: block; }
+.scene-label { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 5px; padding: 6px 10px; color: var(--text); background: var(--surface); font-family: var(--sans); font-size: 12px; font-weight: 500; line-height: 1.2; white-space: nowrap; user-select: none; transition: opacity .25s, background .25s, border-color .25s, box-shadow .25s; }
+button.scene-label:hover, button.scene-label:focus-visible { background: var(--accent-soft); border-color: var(--accent); }
+.scene-label.is-dim { color: var(--muted); }
+.scene-label.is-hidden { opacity: 0; pointer-events: none; }
+.scene-label-self { background: var(--accent); border-color: var(--accent); color: var(--surface); font-size: 14px; padding: 7px 13px; }
+button.scene-label-self:hover, button.scene-label-self:focus-visible { background: var(--accent); color: var(--surface); }
+.scene-label-group { font-size: 11px; }
+.scene-label-tool, .scene-label-role, .scene-label-education { font-size: 11px; color: var(--accent); }
+.scene-label-background { color: var(--muted); font-size: 11px; }
+.graph-inspector { position: relative; height: 280px; min-height: 280px; overflow: hidden; overflow-anchor: none; border-top: 1px solid var(--line); padding: 18px 22px; background: #f7f8f8; }
+.gi-layer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; height: 100%; }
+.gi-main, .gi-side { overflow-y: auto; overflow-x: hidden; min-height: 0; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.gi-main { padding-right: 8px; }
+.gi-main:focus-visible { outline-offset: -2px; }
+.gi-kind { color: var(--accent); font-size: 10px; letter-spacing: .06em; }
+.gi-state { display: block; margin: 4px 0 7px; color: var(--muted); font-size: 9px; letter-spacing: .02em; }
+.gi-preview-path { color: var(--muted); font-size: 9px; line-height: 1.7; margin: 0 0 10px; letter-spacing: .025em; }
+.gi-main h2 { font-family: var(--sans); font-size: 21px; font-weight: 500; letter-spacing: -.025em; margin: 2px 0 7px; line-height: 1.25; }
+.gi-path { display: flex; flex-wrap: wrap; gap: 4px; font-size: 10px; line-height: 1.6; color: var(--muted); margin: 0 0 8px; overflow-wrap: anywhere; }
+.gi-desc { font-size: 13px; line-height: 1.7; color: var(--muted); margin: 0; }
+.gi-side { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
+.gi-list { margin: 0; max-width: 100%; font-size: 12px; }
+.gi-list .mono { display: block; font-size: 10px; color: var(--muted); margin-bottom: 7px; }
+.gi-list-items { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.gi-list-items li { margin: 0; padding: 0; max-width: 100%; }
+.gi-list-items button { max-width: 100%; }
+.gi-back { flex-shrink: 0; }
+.gi-reset { text-transform: none; }
+.gi-node-button { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 11px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 6px; font-size: 12px; text-align: left; line-height: 1.35; transition: background .2s, border-color .2s; }
+.gi-node-button:hover { background: var(--accent-soft); border-color: var(--accent); }
+.gi-node-button[aria-pressed="true"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.gi-related, .gi-meta { color: var(--muted); font-size: 10px; line-height: 1.65; margin: 0; }
+.gi-hint { color: var(--muted); font-size: 10px; letter-spacing: .025em; line-height: 1.6; }
+.gi-navigation, .gi-breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.gi-navigation button, .gi-breadcrumbs button, .gi-path button { min-height: 32px; border: 0; background: transparent; padding: 4px 5px; color: var(--accent); font-size: 11px; text-decoration: underline; text-underline-offset: 3px; }
+.scene-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 13px 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; }
+.scene-legend { display: inline-flex; align-items: center; gap: 7px; }
+.legend-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+.static-map-desktop { width: 100%; height: 100%; display: block; }
+
+.skill-explorer { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.skill-explorer-head { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 20px 22px; border-bottom: 1px solid var(--line); font-size: 11px; color: var(--muted); }
+.skill-explorer-head .mono { font-size: 10px; color: var(--accent); }
+.skill-content { padding: 24px 22px; min-height: 300px; }
+.skill-content h3 { margin: 0 0 10px; font-family: var(--sans); font-weight: 400; font-size: 27px; line-height: 1.25; letter-spacing: -.025em; scroll-margin-top: calc(var(--header-h) + 24px); }
+.skill-description { margin: 0 0 20px; font-size: 14px; line-height: 1.75; color: var(--muted); }
+.skill-meta { font-size: 10px; color: var(--muted); margin: 0 0 18px; }
+.skill-navigation { display: flex; justify-content: space-between; gap: 12px; padding: 8px 16px 0; }
+.skill-navigation button { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 6px; border: 0; background: transparent; color: var(--accent); font-size: 12px; }
+.skill-navigation svg { width: 20px; height: 20px; }
+.skill-home { text-decoration: underline; text-underline-offset: 4px; }
+.skill-trail { font-size: 11px; line-height: 1.6; color: var(--muted); margin: 0 0 14px; overflow-wrap: anywhere; }
+.skill-children { display: grid; gap: 8px; }
+.skill-children button { display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 56px; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--bg); text-align: left; font-size: 14px; line-height: 1.5; transition: background .25s, border-color .25s, transform .25s var(--ease); }
+.skill-children button:hover { border-color: var(--accent); background: var(--accent-soft); }
+.skill-children button:active { transform: scale(.985); }
+.skill-child-copy { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.skill-child-copy small { color: var(--muted); font-size: 11px; }
+.skill-children button > svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
+.skill-children.is-tools { grid-template-columns: 1fr 1fr; }
+.skill-children.is-tools button { font-size: 13px; padding: 10px; min-height: 48px; }
+.skill-children.is-tools button > svg { display: none; }
+.skill-symbol { position: relative; width: 30px; height: 30px; flex: none; display: block; }
+.skill-symbol i { position: absolute; width: 13px; height: 13px; border: 1px solid var(--accent); border-radius: 3px; background: var(--accent-soft); }
+.skill-symbol i:nth-child(1) { top: 1px; left: 1px; }
+.skill-symbol i:nth-child(2) { top: 9px; left: 15px; }
+.skill-symbol i:nth-child(3) { top: 17px; left: 1px; }
+.symbol-1 i { border-radius: 50%; }
+.symbol-2 { transform: rotate(45deg); }
+.symbol-3 i:nth-child(2) { background: var(--accent); }
+.symbol-4 i { border-radius: 50% 50% 2px 2px; }
+
+/* Static snapshot: the hero skill card folds every capability, group and tool into
+   native <details> disclosures, so the downloaded file expands without JavaScript. */
+.static-skills .skill-content { min-height: 0; }
+.static-skills { interpolate-size: allow-keywords; }
+/* The download expands disclosures in place. Pin the card to the top of its grid row so its
+   growing height never re-centers it against the copy column, and turn off scroll anchoring
+   so Chrome does not scroll the page to chase content when a panel opens. Together they keep
+   the clicked summary at the same viewport position. Both selectors only match the snapshot. */
+html:has(.static-skills) { overflow-anchor: none; }
+.hero-scene:has(.static-skills) { align-self: start; }
+.static-skills .static-skill-list { grid-template-columns: 1fr; gap: 6px; }
+.static-skill-item { border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.static-skill-item > summary,
+.static-skill-group > summary { display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 50px; padding: 10px 14px; font-size: 14px; line-height: 1.5; list-style: none; cursor: pointer; }
+.static-skill-item > summary::-webkit-details-marker,
+.static-skill-group > summary::-webkit-details-marker { display: none; }
+.static-skill-item > summary > svg,
+.static-skill-group > summary > svg { width: 18px; height: 18px; flex: none; color: var(--accent); transition: transform .25s var(--ease); }
+.static-skill-item[open] > summary,
+.static-skill-group[open] > summary { border-bottom: 1px solid var(--line); }
+.static-skill-item[open] > summary > svg,
+.static-skill-group[open] > summary > svg { transform: rotate(90deg); }
+.static-skill-item > summary:hover,
+.static-skill-group > summary:hover { color: var(--accent); }
+.static-skill-body { display: grid; gap: 10px; padding: 14px 16px 16px; }
+.static-skill-body > p { margin: 0; font-size: 13px; line-height: 1.7; color: var(--muted); max-width: 88ch; }
+.static-skill-group { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.static-skill-group > summary { min-height: 44px; padding: 8px 12px; font-size: 13px; }
+.static-tools { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 4px 28px; margin: 0; padding: 0; }
+.static-tools li { font-size: 12.5px; line-height: 1.65; color: var(--muted); }
+.static-tool-label { color: var(--text); font-weight: 500; }
+.static-skill-leaf { margin: 0; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.static-skill-leaf + .static-skill-leaf { padding-top: 10px; border-top: 1px solid var(--line); }
+.static-skill-leaf-label { color: var(--text); font-weight: 500; }
+.static-skill-leaf-meta { margin-left: 8px; font-size: 10px; letter-spacing: .04em; }
+
+/* Smooth disclosure: modern CSS animates each native details::details-content box from zero
+   to its intrinsic height (interpolate-size on .static-skills turns auto into an animatable
+   keyword) while it fades and reveals. The live explorer fades each level in the same way;
+   both stay inside the no-preference guard so reduced motion keeps its instant behavior. */
+@media (prefers-reduced-motion: no-preference) {
+  .static-skill-item::details-content,
+  .static-skill-group::details-content {
+    block-size: 0;
+    overflow: hidden;
+    opacity: 0;
+    content-visibility: hidden;
+    transition: block-size .36s var(--ease), opacity .3s var(--ease),
+      content-visibility .36s allow-discrete;
+  }
+  .static-skill-item[open]::details-content,
+  .static-skill-group[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+    content-visibility: visible;
+  }
+  .skill-view { animation: skill-view-in .32s var(--ease) both; }
+  @keyframes skill-view-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 58px 0 0; padding: 30px 0 34px; border-top: 1px solid var(--line-strong); gap: 24px; }
+.stats > div { padding-left: 26px; border-left: 1px solid var(--line); min-width: 0; }
+.stats > div:first-child { padding-left: 0; border-left: 0; }
+.stats dt { color: var(--muted); font-family: var(--mono); font-size: 10px; letter-spacing: .065em; text-transform: uppercase; margin-bottom: 8px; }
+.stats dd { margin: 0; font-family: var(--sans); font-size: clamp(24px, 2.5vw, 32px); line-height: 1.2; letter-spacing: -.04em; }
+.stats small { display: block; margin-top: 9px; color: var(--muted); font-family: var(--sans); font-size: 12px; line-height: 1.6; letter-spacing: 0; }
+
+.section { position: relative; isolation: isolate; overflow: clip; padding: clamp(64px, 7.5vw, 100px) 0; border-top: 1px solid var(--line); scroll-margin-top: 0; }
+.section::before { content: ""; position: absolute; inset: 60px 0; width: min(calc(100% - 24px), calc(var(--max) - 32px)); margin-inline: auto; border-radius: 40px; background: radial-gradient(ellipse at var(--glass-position, 20%) 35%, rgba(151,163,179,.12), transparent 70%); opacity: 0; transition: opacity .7s var(--ease); pointer-events: none; z-index: -1; }
+.section[data-focused="true"]::before { opacity: 1; }
+.section > .wrap { position: relative; isolation: isolate; transform-origin: center top; transition: transform 1.1s var(--ease), opacity .85s var(--ease); }
+.section > .wrap::before, .section > .wrap::after { content: ""; position: absolute; inset: -24px 28px -28px; border-radius: 26px; pointer-events: none; z-index: -1; opacity: 0; transform: translate3d(0,8px,0) scale(.995); transition: opacity .65s var(--ease), transform .8s var(--ease); }
+.section > .wrap::before { border: 1px solid rgba(147,157,169,.34); background: linear-gradient(145deg,rgba(255,255,255,.94),rgba(240,244,248,.8)); box-shadow: 0 22px 56px -30px rgba(22,23,26,.25), 0 3px 12px -8px rgba(22,23,26,.15), inset 0 1px 0 rgba(255,255,255,.98); }
+.section > .wrap::after { background: linear-gradient(115deg,transparent 12%,rgba(255,255,255,.84) 34%,rgba(215,222,230,.12) 47%,rgba(255,255,255,.72) 61%,transparent 76%); background-size: 240% 100%; background-position: var(--glass-position, 20%) 50%; box-shadow: inset 1px 1px 0 rgba(255,255,255,.95), inset -1px -1px 0 rgba(100,111,124,.07); transition: opacity .65s var(--ease), transform .8s var(--ease), background-position .3s ease-out; }
+.section[data-focused="true"] > .wrap::before { opacity: 1; transform: none; -webkit-backdrop-filter: blur(16px) saturate(108%); backdrop-filter: blur(16px) saturate(108%); }
+.section[data-focused="true"] > .wrap::after { opacity: .75; transform: none; }
+.section[data-reveal="out"] > .wrap { opacity: .56; transform: translate3d(0,30px,0) scale(.975); }
+.section[data-reveal="in"] > .wrap { opacity: 1; transform: none; }
+.section:focus-within > .wrap { opacity: 1; transform: none; }
+.sec-meta { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
+.sec-label { display: flex; align-items: center; gap: 10px; color: var(--accent); font-size: 10px; letter-spacing: .12em; }
+.sec-label::before { content: ""; width: 20px; height: 1px; background: var(--accent); }
+.sec-title { font-family: var(--sans); font-size: clamp(30px, 3vw, 40px); font-weight: 500; line-height: 1.16; letter-spacing: -.035em; margin: 0 0 40px; max-width: 27ch; text-wrap: pretty; }
+.sec-body { max-width: 1030px; }
+.sec-body p { font-size: 15px; line-height: 1.85; color: var(--muted); margin: 0 0 20px; max-width: 78ch; text-wrap: pretty; }
+.sec-body code { font-family: var(--mono); font-size: .86em; background: var(--accent-soft); color: var(--accent); padding: 2px 5px; border-radius: 3px; }
+.job { display: grid; grid-template-columns: 175px minmax(0, 1fr); gap: 34px; padding: 28px 0; border-top: 1px solid var(--line); }
+.job:first-of-type { border-color: var(--line-strong); }
+.job-meta { display: flex; flex-direction: column; gap: 4px; padding-top: 3px; }
+.job-meta .mono { font-size: 10px; color: var(--muted); letter-spacing: .02em; }
+.job:first-of-type .job-meta::before { content: ""; width: 7px; height: 7px; margin: 3px 0 10px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 4px var(--accent-soft); }
+.job h3 { font-size: 19px; font-weight: 500; letter-spacing: -.02em; line-height: 1.45; margin: 0 0 12px; }
+.job h3 span { color: var(--muted); font-weight: 400; }
+.job ul { padding: 0; margin: 0; list-style: none; }
+.job li { position: relative; padding-left: 16px; font-size: 14.5px; color: var(--muted); line-height: 1.8; margin-bottom: 9px; max-width: 80ch; }
+.job li:last-child { margin-bottom: 0; }
+.job li::before { content: ""; position: absolute; left: 0; top: .85em; width: 5px; height: 1px; background: var(--accent); }
+.stack-block { margin-top: 38px; padding: 28px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.subhead { color: var(--accent); font-size: 10px; margin-bottom: 20px; letter-spacing: .1em; }
+.stack-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.stack-label { color: var(--muted); font-size: 10px; margin-bottom: 9px; }
+.stack-items { font-size: 14px; color: var(--text); line-height: 1.8; }
+.sec-body .stack-practices { color: var(--muted); font-size: 10px; margin: 24px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.education-block { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
+.education-row { display: flex; justify-content: space-between; gap: 24px; padding: 8px 0; font-size: 14px; color: var(--muted); }
+.education-row .mono { font-size: 11px; white-space: nowrap; }
+
+.caps { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; border-top: 1px solid var(--line-strong); }
+.cap { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.cap .mono { color: var(--muted); font-size: 10px; letter-spacing: .025em; text-align: right; }
+.sec-body .note { margin-top: 26px; padding: 16px 20px; border-left: 2px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; font-size: 14px; color: var(--muted); line-height: 1.8; max-width: 78ch; }
+.caps + .note { margin-top: 32px; }
+.sec-body .note + .note { margin-top: 16px; }
+.open-source-note a { color: var(--accent); text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.open-source-note a:hover { text-decoration-color: var(--accent); }
+.diagram { margin: 32px 0 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.decomposer-flow { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 48px; align-items: center; padding: 10px 12px; }
+.flow-stage { position: relative; display: flex; flex-direction: column; gap: 9px; }
+.flow-stage::after { content: "→"; position: absolute; left: calc(100% + 17px); top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 20px; }
+.flow-stage:nth-child(3)::after { display: none; }
+.flow-node { display: block; min-height: 34px; padding: 6px 12px; border: 1px solid var(--line-strong); border-radius: 6px; text-align: center; font-size: 12px; background: var(--bg); color: var(--accent); }
+.flow-root { background: var(--accent); color: var(--surface); border-color: var(--accent); padding-top: 13px; padding-bottom: 13px; }
+.flow-continuation { font-size: 10px; color: var(--muted); }
+.diagram figcaption { color: var(--muted); font-size: 10px; line-height: 1.8; margin-top: 18px; letter-spacing: .04em; }
+.proof { width: 100%; border-collapse: collapse; margin: 30px 0 0; font-size: 14px; }
+.proof caption { caption-side: top; text-align: left; color: var(--muted); font-size: 10px; margin-bottom: 12px; font-family: var(--mono); letter-spacing: .09em; text-transform: uppercase; }
+.proof th { color: var(--muted); font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; font-weight: 400; text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line-strong); }
+.proof td { padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+.proof td:first-child { width: 30%; padding-right: 24px; color: var(--text); }
+.sec-body .stack-line { margin-top: 20px; color: var(--muted); font-size: 11px; letter-spacing: .035em; line-height: 1.9; }
+
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 44px; }
+.project { position: relative; padding: 27px 0 30px; border-top: 1px solid var(--line); }
+.project:first-child { grid-column: 1 / -1; border-color: var(--line-strong); }
+.project h3 { font-size: 21px; font-weight: 500; letter-spacing: -.025em; margin: 0 0 6px; }
+.project .meta { color: var(--muted); font-size: 10px; letter-spacing: .035em; }
+.project p { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.8; max-width: 78ch; }
+.project-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; color: var(--accent); font-size: 10px; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 5px; letter-spacing: .05em; transition: text-decoration-color .3s; }
+.project-link:hover { text-decoration-color: var(--accent); }
+.sec-body .more-link { margin: 18px 0 0; }
+.section.contact { background: transparent; padding: 40px 0 44px; }
+.contact .sec-meta { margin-bottom: 12px; }
+.contact .sec-title { font-size: 26px; margin-bottom: 14px; }
+.contact .sec-body p { font-size: 14px; margin-bottom: 8px; }
+.contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 14px; max-width: 1030px; }
+.contact-actions .text-link:first-child { font-size: 16px; font-weight: 500; letter-spacing: -.01em; }
+
+.top.is-minimal { border-bottom-color: transparent; }
+.minimal { padding: 32px 24px 64px; }
+.minimal-inner { max-width: 840px; padding: clamp(24px, 4vw, 48px); animation: rise .65s var(--ease) both; }
+.minimal-head { padding-bottom: 12px; }
+.minimal-head .kicker { font-size: 10px; line-height: 1.75; margin-bottom: 24px; }
+.minimal-head h1 { font-family: var(--sans); font-size: clamp(36px, 4vw, 44px); font-weight: 500; letter-spacing: -.05em; line-height: 1.15; margin-bottom: 24px; }
+.minimal-summary { font-family: var(--sans); font-size: 17px; line-height: 1.9; color: var(--muted); margin: 0 0 22px; max-width: 64ch; }
+.minimal-proof { font-size: 10px; line-height: 1.8; color: var(--muted); margin: 0 0 12px; letter-spacing: .03em; }
+.min-section { margin-top: 38px; }
+.min-label { color: var(--accent); font-family: var(--mono); font-size: 10px; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 16px; padding-top: 24px; border-top: 1px solid var(--line); }
+.min-rows, .min-projects { list-style: none; margin: 0; padding: 0; }
+.min-row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.min-row:last-child { border-bottom: 0; }
+.min-role { font-weight: 500; }
+.min-company { color: var(--muted); }
+.min-period { font-size: 10px; color: var(--muted); white-space: nowrap; letter-spacing: .025em; }
+.min-project { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.min-project:first-child { padding-top: 4px; }
+.min-project:last-child { border-bottom: 0; }
+.min-project-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.min-project-name { font-size: 17px; font-weight: 500; }
+.min-project-name a { text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.min-project-name a:hover { color: var(--accent); }
+.min-project-meta { color: var(--muted); font-size: 9px; letter-spacing: .02em; text-align: right; }
+.min-project p { font-family: var(--sans); font-size: 15px; line-height: 1.85; color: var(--muted); margin: 10px 0 0; }
+.text-link.compact { font-size: 13px; margin-top: 12px; }
+.min-focus { display: grid; gap: 15px; }
+.min-focus-row { display: grid; grid-template-columns: 65px 1fr; gap: 20px; font-size: 14px; color: var(--muted); line-height: 1.8; }
+.min-focus-label { font-family: var(--mono); font-size: 10px; padding-top: 4px; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+.min-contact-links { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+
+.glass-surface { position: relative; isolation: isolate; border-radius: 24px; transition: transform .55s var(--ease), opacity .3s var(--ease); }
+.glass-surface > * { position: relative; z-index: 1; }
+.hero-copy.glass-surface::before, .minimal .glass-surface::before { content: ""; position: absolute; inset: -16px; z-index: -1; border: 1px solid rgba(143,157,175,.28); border-radius: 24px; background: linear-gradient(140deg,rgba(255,255,255,.96),rgba(237,242,247,.76)); box-shadow: 0 18px 40px -28px rgba(24,40,60,.25),inset 0 1px 0 white; opacity: 0; transition: opacity .25s ease; pointer-events: none; }
+@media (hover: hover) and (pointer: fine) {
+  .glass-surface[data-pointer="true"], .section[data-reveal] > .glass-surface[data-pointer="true"] { opacity: 1; transform: translate3d(0,-3px,0) scale(1.012); transition-duration: .55s; }
+  .hero-copy.glass-surface[data-pointer="true"]::before, .minimal .glass-surface[data-pointer="true"]::before { opacity: 1; }
+  .section > .glass-surface[data-pointer="true"]::before { opacity: 1; transform: none; border-color: rgba(119,137,160,.4); box-shadow: 0 22px 56px -30px rgba(24,40,60,.25),inset 0 1px 0 white; -webkit-backdrop-filter: blur(16px) saturate(108%); backdrop-filter: blur(16px) saturate(108%); }
+  .section > .glass-surface[data-pointer="true"]::after { opacity: 1; transform: none; }
+  main:has(.glass-surface[data-pointer="true"]) .section:not(:has(> .glass-surface[data-pointer="true"])) > .wrap::before, main:has(.glass-surface[data-pointer="true"]) .section:not(:has(> .glass-surface[data-pointer="true"])) > .wrap::after { opacity: .15; }
+}
+
+/* The contact band is the page footer and stays plain: no glass plate, no focus glow, no hover lift. */
+.section.contact::before,
+.section.contact > .wrap::before,
+.section.contact > .wrap::after { display: none; }
+.section.contact > .glass-surface[data-pointer="true"] { transform: none; }
+
+@supports (animation-timeline: scroll()) {
+  .top::after { content: ""; position: absolute; bottom: -1px; left: 0; width: 100%; height: 1px; background: var(--accent); transform-origin: left; animation: reading-progress linear both; animation-timeline: scroll(root); opacity: .6; }
+  @keyframes reading-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
+
+@media (max-width: 1200px) {
+  .top-inner { gap: 20px; }
+  .nav { gap: 14px; }
+  .brand { font-size: 9px; gap: 8px; }
+  .hero-grid { gap: 36px; }
+  .hero h1 { font-size: 52px; }
+  .scene-heading, .scene-foot { padding-left: 18px; padding-right: 18px; }
+  .graph-inspector { padding-left: 18px; padding-right: 18px; }
+  .stack-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 1100px) {
+  .nav { display: none; }
+  .nav-menu { display: inline-block; }
+  .nav.is-open { display: grid; position: absolute; top: calc(var(--header-h) - 1px); left: 0; right: 0; max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior-y: contain; padding: 16px var(--pad) 24px; background: var(--surface); border-bottom: 1px solid var(--line-strong); box-shadow: 0 20px 25px -25px #626958; gap: 2px; }
+  .nav a { min-height: 48px; width: fit-content; font-size: 15px; }
+  .nav a[href="#decomposer"] { display: inline-flex; }
+  .brand { font-size: 10px; }
+}
+@media (max-width: 980px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-copy { max-width: 700px; }
+  .hero h1 { font-size: clamp(48px, 7vw, 64px); }
+  .hero-line-break { display: none; }
+  .lede { max-width: 66ch; font-size: 16px; }
+  .hero-scene { width: 100%; }
+  .skill-children { grid-template-columns: 1fr 1fr; }
+  .skill-children button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .stats { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+  .stats > div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .job { grid-template-columns: 1fr; gap: 12px; }
+  .job-meta { flex-direction: row; align-items: center; gap: 16px; }
+  .job:first-of-type .job-meta::before { margin: 0 3px 0 0; }
+  .caps { column-gap: 28px; }
+  .cap { flex-direction: column; gap: 4px; }
+  .cap .mono { text-align: left; }
+}
+@media (max-width: 640px) {
+  :root { --pad: 24px; --header-h: 68px; }
+  .top-inner { gap: 8px; }
+  .brand-full { display: none; }
+  .brand-short { display: inline; }
+  .brand { font-size: 10px; gap: 9px; }
+  .brand-mark { width: 19px; height: 19px; gap: 2px; }
+  .top-actions { gap: 8px; }
+  .mode-toggle { padding: 0 11px; font-size: 11px; gap: 5px; }
+  .cv-link { font-size: 12px; }
+  .cv-link svg { display: none; }
+  .hero { padding-top: 46px; }
+  .kicker { font-size: 9px; gap: 7px; margin-bottom: 26px; }
+  .hero h1 { font-size: clamp(43px, 10.7vw, 62px); margin-bottom: 26px; line-height: 1.08; }
+  .lede { font-size: 15px; line-height: 1.85; }
+  .actions { gap: 26px; }
+  .text-link { font-size: 13px; }
+  .hero-grid { gap: 30px; }
+  .skill-explorer-head { padding: 17px 18px; font-size: 10px; }
+  .skill-content { padding: 22px 18px; }
+  .skill-content h3 { font-size: 27px; }
+  .skill-children { grid-template-columns: 1fr; }
+  .skill-children button { min-height: 64px; }
+  .skill-children.is-tools button { min-height: 48px; }
+  .stats { gap: 26px 18px; margin-top: 36px; padding: 26px 0 30px; }
+  .stats > div { padding-left: 18px; }
+  .stats dt { font-size: 9px; letter-spacing: .025em; }
+  .stats dd { font-size: 27px; }
+  .stats small { font-size: 11px; margin-top: 8px; }
+  .section { padding: 58px 0; }
+  .section > .wrap::before, .section > .wrap::after { inset: -18px 10px; border-radius: 22px; }
+  .sec-title { font-size: 33px; margin-bottom: 30px; }
+  .sec-body p { font-size: 15px; line-height: 1.8; }
+  .job { padding: 25px 0; }
+  .job-meta .mono { font-size: 9px; }
+  .job h3 { font-size: 18px; }
+  .job li { font-size: 14px; }
+  .stack-block { padding: 22px 20px; }
+  .stack-grid { grid-template-columns: 1fr; gap: 24px; }
+  .education-row { flex-direction: column; gap: 8px; }
+  .caps { grid-template-columns: 1fr; }
+  .cap { flex-direction: row; align-items: center; gap: 18px; padding: 15px 0; }
+  .cap > :first-child { flex: 1; }
+  .cap .mono { font-size: 9px; max-width: 110px; text-align: right; }
+  .sec-body .note { font-size: 14px; padding: 16px; }
+  .diagram { padding: 22px 16px; }
+  .decomposer-flow { grid-template-columns: 1fr; gap: 32px; padding: 0; }
+  .flow-stage { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .flow-stage::after { content: "↓"; top: calc(100% + 1px); left: 50%; transform: translateX(-50%); }
+  .flow-stage:nth-child(3)::after { display: block; }
+  .flow-node { flex: 1; min-width: 64px; padding: 8px 10px; }
+  .flow-stage:nth-child(3) .flow-node { min-width: 85px; }
+  .flow-root { flex: 0 1 130px; }
+  .flow-continuation { text-align: center; }
+  .diagram figcaption { font-size: 10px; }
+  .proof td:first-child { padding-right: 18px; width: 36%; }
+  .proof td { font-size: 14px; }
+  .projects { grid-template-columns: 1fr; gap: 0; }
+  .project { padding: 24px 0; }
+  .project p { font-size: 14px; }
+  .contact-actions { gap: 8px 24px; }
+  .minimal { padding: 22px 10px 48px; }
+  .minimal-inner { padding: 30px 18px; }
+  .minimal-head h1 { font-size: 36px; }
+  .minimal-summary { font-size: 16px; }
+  .min-row { flex-direction: column; gap: 5px; }
+  .min-project-head { flex-direction: column; gap: 6px; }
+  .min-project-meta { text-align: left; }
+  .min-focus-row { grid-template-columns: 1fr; gap: 4px; }
+  .min-contact-links { gap: 6px 20px; }
+}
+@media (max-width: 360px) {
+  :root { --pad: 20px; }
+  .top-inner { padding-left: 16px; padding-right: 12px; gap: 4px; }
+  .top-actions { gap: 2px; }
+  .brand { font-size: 9px; gap: 7px; }
+  .brand-mark { width: 16px; height: 16px; }
+  .mode-toggle { padding: 0 9px; }
+  .hero h1 { font-size: 43px; }
+  .stats dd { font-size: 24px; }
+  .skill-explorer-head { gap: 8px; }
+  .skill-explorer-head .mono { font-size: 9px; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .section > .wrap::before { background: var(--surface); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .hero-copy.glass-surface::before, .minimal .glass-surface::before { background: var(--surface); }
+  .section::before, .section > .wrap::after { display: none; }
+  .section[data-focused] > .wrap::before { background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glass-surface[data-pointer] { transform: none !important; }
+  .section::before { background: radial-gradient(ellipse at 50% 35%,rgba(151,163,179,.12),transparent 70%); }
+  .section > .wrap::after { background-position: 50% 50%; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .rise, .sec-meta, .sec-title, .section[data-reveal] > .wrap { opacity: 1; transform: none; }
+  .top::after { display: none; }
+}
+
+/* Tailored AI Solutions & Platform Engineer view — inherits tokens from ../styles.css */
+
+.solutions-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0 0 32px;
+}
+
+.solutions-pillar {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 26px;
+  transition: border-color .25s var(--ease), box-shadow .3s var(--ease);
+}
+
+.solutions-pillar:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 12px 28px -22px rgba(22, 23, 26, .18);
+}
+
+.solutions-pillar-tag {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: .1em;
+  margin: 0 0 10px;
+}
+
+.solutions-pillar h3 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.35;
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.solutions-pillar p {
+  font-size: 14px;
+  line-height: 1.78;
+  color: var(--muted);
+  margin: 0;
+}
+
+.poc-callout {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 28px 30px;
+  box-shadow: 0 18px 42px -32px rgba(22, 23, 26, .2);
+}
+
+.poc-callout-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.poc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: .09em;
+}
+
+.poc-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.poc-callout h3 {
+  font-size: clamp(21px, 2.2vw, 25px);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  line-height: 1.28;
+  margin: 0 0 10px;
+}
+
+.poc-callout > p {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 82ch;
+}
+
+.poc-flow-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.poc-step {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 13px 14px;
+}
+
+.poc-step-num {
+  display: block;
+  color: var(--accent);
+  font-size: 9.5px;
+  letter-spacing: .08em;
+  margin-bottom: 5px;
+}
+
+.poc-step-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.poc-step-sub {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.poc-cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.poc-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform .25s var(--ease), opacity .2s;
+}
+
+.poc-button:hover {
+  opacity: .93;
+  transform: translateY(-1px);
+}
+
+.poc-meta-note {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+.analytics-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 8px;
+}
+
+.analytics-node {
+  position: relative;
+  padding: 16px 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.analytics-node-tag {
+  color: var(--accent);
+  font-size: 9.5px;
+  letter-spacing: .08em;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.analytics-node strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.analytics-node span {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+@media (max-width: 1280px) {
+  .top-actions a.mode-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .solutions-pillars {
+    grid-template-columns: 1fr;
+  }
+  .poc-flow-strip,
+  .analytics-pipeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .poc-callout {
+    padding: 22px 20px;
+  }
+  .poc-flow-strip,
+  .analytics-pipeline {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1100px) {
+  .top { position: static; }
+  .top-inner { height: auto; flex-wrap: wrap; padding-top: 12px; padding-bottom: 6px; row-gap: 0; }
+  .top .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; width: 100%; margin-left: 0; }
+  .top .nav a { min-height: 40px; font-size: 12.5px; }
+  .top::after { display: none; }
+  html { scroll-padding-top: 16px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="top"><div class="top-inner"><a class="brand" href="#top" aria-label="LIANG Yee Ching (Happy) — back to top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-full">LIANG YEE CHING (HAPPY)</span><span class="brand-short" aria-hidden="true">HAPPY LIANG</span></a><nav class="nav" id="section-nav" aria-label="Sections"><a href="#delivery">Solutions Focus</a><a href="#experience">Experience</a><a href="#analytics">Analytics &amp; ML</a><a href="#control-tower">LLMOps &amp; Governance</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header><main id="main" tabindex="-1"><section class="hero" id="top" aria-label="Introduction"><div class="wrap"><div class="hero-grid"><div class="hero-copy glass-surface"><p class="kicker mono rise">LIANG Yee Ching (Happy) <span class="kicker-divider">/</span> Hong Kong</p><h1 class="rise" style="animation-delay:0.06s">AI Solutions &amp; <br/><span class="hero-emphasis">Platform Engineer</span></h1><p class="lede rise" style="animation-delay:0.12s">Hands-on AI solutions and platform engineer with 7+ years building production AI tools, data pipelines, and mission-critical operational systems. Translates ambiguous executive and operational questions into rapid, decision-ready prototypes, then matures validated tools into governed production services with clear ownership. Personally built AI and data automation for both non-technical operators and technical teams — including document-review workflows, RAG knowledge retrieval, cross-system data reconciliation, practical analytics, and low-latency executive dashboards — while leading enterprise-wide AI delivery transformation across 30+ services. Combines breadth across Python, LLM orchestration, data engineering, light machine learning, and cloud operations with executive stakeholder skills: simplifying technical trade-offs, challenging low-value complexity, and enforcing security, rollback, and runbook standards for sensitive commercial data.</p><div class="actions rise" style="animation-delay:0.2s"><a class="text-link primary" href="https://happyliang12.github.io/cv/ai-solutions-platform/poc/index.html">Launch Interactive PoC<span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://happyliang12.github.io/cv/ai-solutions-platform/Happy-Liang-AI-Solutions-CV.pdf" download="">Download PDF CV<span class="arrow" aria-hidden="true">↓</span></a><a class="text-link" href="#experience">Read Experience<span class="arrow" aria-hidden="true">↘</span></a></div></div><figure class="hero-scene is-explorer" aria-label="Technical skill map"><div class="skill-explorer is-overview static-skills"><div class="skill-explorer-head"><span class="mono">The skill map</span><span>4 capabilities · 83 tools</span></div><div class="skill-content"><h3>Explore the skills.</h3><p class="skill-description">12 skill groups. Open a capability to explore its groups and tools.</p><div class="skill-children static-skill-list"><details class="static-skill-item"><summary><span class="skill-symbol symbol-0" aria-hidden="true"><i></i><i></i><i></i></span><span class="skill-child-copy"><span>Platform</span><small>3 skill groups</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>30+ services across 32 repositories: Java/Spring, Python, React, Kong and Nginx. System analysis, microservice migration, shared libraries, and API contracts.</p><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Backend</span><small>9 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Java 21/Spring Boot services for the 30+ service platform: REST APIs, OAuth2/OIDC, ABAC, optimistic locking, RabbitMQ, and JPA + jOOQ.</p><ul class="static-tools"><li><span class="static-tool-label">Java 21</span> — Primary backend language for the 30+ service platform.</li><li><span class="static-tool-label">Spring Boot/Cloud</span> — Service framework for REST APIs, configuration, and service-to-service calls.</li><li><span class="static-tool-label">JPA/Hibernate</span> — Relational persistence for transactional services.</li><li><span class="static-tool-label">jOOQ</span> — Typed SQL for complex queries alongside JPA.</li><li><span class="static-tool-label">REST</span> — API contracts between platform services and React UIs.</li><li><span class="static-tool-label">OAuth2/OIDC</span> — OpenID Connect (OIDC) on OAuth2 for authentication and single sign-on.</li><li><span class="static-tool-label">ABAC</span> — Attribute-based access control for operator actions.</li><li><span class="static-tool-label">RabbitMQ</span> — Asynchronous messaging and fan-out between services.</li><li><span class="static-tool-label">Python</span> — Services and tooling; Flask APIs and data scripts.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Frontend</span><small>6 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>React 19 and TypeScript dashboards; htmlcraft visual editor; Ant Design and Redux Toolkit in operator UIs.</p><ul class="static-tools"><li><span class="static-tool-label">React 19</span> — Operator dashboards and the htmlcraft editor.</li><li><span class="static-tool-label">TypeScript</span> — Typed frontend and Node tooling, including the MCP server.</li><li><span class="static-tool-label">Vite</span> — Build tooling for React apps and this CV site.</li><li><span class="static-tool-label">Ant Design</span> — Enterprise UI components for operator dashboards.</li><li><span class="static-tool-label">Redux Toolkit</span> — State management for complex React workflows.</li><li><span class="static-tool-label">HTML/CSS</span> — Semantic HTML and CSS for this site and single-file decks.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Data &amp; integration</span><small>9 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Relational, document, and vector stores; Kong and Nginx. EV Charge Log uses idempotent Google Sheets sync.</p><ul class="static-tools"><li><span class="static-tool-label">PostgreSQL</span> — Primary relational store for platform services.</li><li><span class="static-tool-label">MySQL/MariaDB</span> — Relational stores for services and local stacks.</li><li><span class="static-tool-label">MongoDB</span> — Task and thread state for the Agent Control Tower and aria-conductor.</li><li><span class="static-tool-label">Milvus</span> — Vector database for embedding search and retrieval.</li><li><span class="static-tool-label">Oracle</span> — Working knowledge; legacy integration.</li><li><span class="static-tool-label">H2</span> — In-memory database for tests and local runs.</li><li><span class="static-tool-label">SQLite</span> — Lightweight local storage and test fixtures.</li><li><span class="static-tool-label">Kong</span> — API gateway for the 30+ service platform.</li><li><span class="static-tool-label">Nginx</span> — Reverse proxy and static file serving.</li></ul></div></details></div></details><details class="static-skill-item"><summary><span class="skill-symbol symbol-1" aria-hidden="true"><i></i><i></i><i></i></span><span class="skill-child-copy"><span>Agent systems</span><small>3 skill groups</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Agent profiles, LLM integration, and the Agent Control Tower: agent task queue, agent lifecycle, warm agent pool, self-improvement, knowledge base, dynamic workflow, active notifications, human-in-the-loop control, live state, versioned agent definitions, and agent-generated dashboards.</p><details class="static-skill-group"><summary><span class="skill-child-copy"><span>AI agents</span><small>9 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Self-built agent runtime, agent profiles and lifecycle, agent task queue, human-in-the-loop control, active notifications, MCP, A2A, AG-UI/SSE, and a self-built agent-pod registry.</p><ul class="static-tools"><li><span class="static-tool-label">Agent runtime</span> — Self-built agent runtime and agent core for the Agent Control Tower.</li><li><span class="static-tool-label">Agent profiles</span> — Named overlays in the self-built agent runtime that define model, prompt, tools, agents, and skills.</li><li><span class="static-tool-label">Agent lifecycle</span> — Draft, active, retiring, and retired states.</li><li><span class="static-tool-label">Human-in-the-loop</span> — A person reviews and approves an agent action before it executes.</li><li><span class="static-tool-label">Active notification system</span> — Pushes agent and workflow events to operators.</li><li><span class="static-tool-label">MCP</span> — Tool interface used by agents and the htmlcraft MCP server.</li><li><span class="static-tool-label">A2A</span> — Agent-to-agent protocol used by the Agent Control Tower.</li><li><span class="static-tool-label">AG-UI/SSE</span> — Streams agent UI events to operator dashboards.</li><li><span class="static-tool-label">Agent-pod registry</span> — Self-built registry of agent pods and loaded profiles.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>LLM</span><small>4 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>LLM integration and prompt/tool design; LangChain and OpenSandbox. AI Glass uses VLM verification.</p><ul class="static-tools"><li><span class="static-tool-label">LLM integration</span> — Wiring LLM calls into platform services and agents.</li><li><span class="static-tool-label">Prompt/tool design</span> — Prompts and tool schemas for reliable agent behavior.</li><li><span class="static-tool-label">LangChain</span> — LLM orchestration used in prototypes.</li><li><span class="static-tool-label">OpenSandbox</span> — Per-agent sandbox containers in aria-conductor.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Agent Control Tower</span><small>16 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Built for human decision support, agent execution, and human governance. Design owner at OOCL: a self-built agent runtime and agent core with agent lifecycle and queue-based dispatch, advanced human-in-the-loop gates, dynamic workflow, dynamic dashboards, a knowledge base, and active alerts and notifications. Supporting capabilities: warm agent pool, self-improvement, versioned agent definitions, live state, multi-replica routing, durable task state, an agent-pod registry, and a credential proxy. aria-conductor is the open-source simplification.</p><ul class="static-tools"><li><span class="static-tool-label">Agent lifecycle</span> — Draft, active, retiring, and retired states.</li><li><span class="static-tool-label">Agent task queue</span> — Queues and dispatches agent tasks across available workers.</li><li><span class="static-tool-label">Warm agent pool</span> — A pool of agent profiles pre-warmed per worker pod, lazily loaded and capped per replica.</li><li><span class="static-tool-label">Self-improvement pipeline</span> — Turns run feedback into agent updates.</li><li><span class="static-tool-label">Knowledge base</span> — Shared, versioned knowledge for agent tasks.</li><li><span class="static-tool-label">Dynamic workflow</span> — Workflows defined and changed at runtime.</li><li><span class="static-tool-label">Active notification system</span> — Pushes agent and workflow events to operators.</li><li><span class="static-tool-label">Agent-generated dashboard</span> — Agent-generated views built from declarative queries.</li><li><span class="static-tool-label">Human-in-the-loop gate</span> — Review and approve pending agent actions before they run.</li><li><span class="static-tool-label">Versioned agent definitions</span> — Every change to an agent definition is versioned.</li><li><span class="static-tool-label">Live state tracking</span> — Per-agent state and current work in the operator UI.</li><li><span class="static-tool-label">A2A</span> — Agent-to-agent protocol used by the Agent Control Tower.</li><li><span class="static-tool-label">Multi-replica routing</span> — Routes agent tasks across replica workers.</li><li><span class="static-tool-label">Durable task state</span> — Task and thread state persisted for recovery.</li><li><span class="static-tool-label">Agent-pod registry</span> — Self-built registry of agent pods and loaded profiles.</li><li><span class="static-tool-label">Credential proxy</span> — Brokers credentials so agents do not hold secrets.</li></ul></div></details></div></details><details class="static-skill-item"><summary><span class="skill-symbol symbol-2" aria-hidden="true"><i></i><i></i><i></i></span><span class="skill-child-copy"><span>Observability</span><small>3 skill groups</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Metrics, logs, cloud monitoring, and release checks for a 30+ service platform.</p><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Observability tools</span><small>6 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Grafana dashboards, Prometheus metrics, Azure Monitor, Elasticsearch/Filebeat logs, Metabase reporting, and p50/p95 latency.</p><ul class="static-tools"><li><span class="static-tool-label">Grafana</span> — Dashboards for service health and latency.</li><li><span class="static-tool-label">Prometheus</span> — Metrics collection and alerting on Kubernetes.</li><li><span class="static-tool-label">Azure Monitor</span> — Cloud monitoring for Azure-hosted services.</li><li><span class="static-tool-label">Elasticsearch/Filebeat</span> — Log shipping and search for production services.</li><li><span class="static-tool-label">Metabase</span> — Operational reporting and BI.</li><li><span class="static-tool-label">p50/p95 latency</span> — Latency instrumentation for APIs and releases.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Reliability</span><small>3 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Load and concurrency E2E, rollout verification, and release checks before production.</p><ul class="static-tools"><li><span class="static-tool-label">Load E2E</span> — End-to-end load tests before release.</li><li><span class="static-tool-label">Concurrency E2E</span> — Concurrent workflow tests, including approval races.</li><li><span class="static-tool-label">Rollout verification</span> — Post-deploy health and metrics checks.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Distributed scheduling</span><small>5 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Framework-level recursive job → task → sub-task decomposition over asynchronous messaging, with heartbeat dispatch, queue limits, backpressure, resource-aware scaling, and observable progress.</p><ul class="static-tools"><li><span class="static-tool-label">Job → task → sub-task</span> — Recursive decomposition across N levels.</li><li><span class="static-tool-label">Async fan-out</span> — Dispatches work over asynchronous messaging.</li><li><span class="static-tool-label">Heartbeat dispatch</span> — Keeps dispatching while workers are alive.</li><li><span class="static-tool-label">Backpressure</span> — Respects queue limits so large jobs do not stall.</li><li><span class="static-tool-label">Resource-aware scaling</span> — Scales workers from config or available resources.</li></ul></div></details></div></details><details class="static-skill-item"><summary><span class="skill-symbol symbol-3" aria-hidden="true"><i></i><i></i><i></i></span><span class="skill-child-copy"><span>Delivery &amp; ops</span><small>3 skill groups</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>CI/CD, containers, and test harnesses for an estate of 30+ services and open-source projects.</p><details class="static-skill-group"><summary><span class="skill-child-copy"><span>CI/CD</span><small>5 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Jenkins pipelines, GitHub Actions, SonarQube quality gates, and OIDC trusted publishing for htmlcraft.</p><ul class="static-tools"><li><span class="static-tool-label">Jenkins</span> — CI/CD pipelines for build, test, and deploy.</li><li><span class="static-tool-label">GitHub Actions</span> — CI and publishing, including OIDC for htmlcraft.</li><li><span class="static-tool-label">SonarQube</span> — Static analysis and quality gates.</li><li><span class="static-tool-label">CI quality gates</span> — Builds fail on analysis or test regressions.</li><li><span class="static-tool-label">OIDC trusted publishing</span> — npm publishing from GitHub Actions without stored tokens.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Containers &amp; runtime</span><small>5 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Docker, Kubernetes, Rancher, Linux, and UAT deploys.</p><ul class="static-tools"><li><span class="static-tool-label">Docker</span> — Local stacks and service images.</li><li><span class="static-tool-label">Kubernetes</span> — Container orchestration for UAT and production.</li><li><span class="static-tool-label">Rancher</span> — Kubernetes management for the platform.</li><li><span class="static-tool-label">Linux</span> — Primary runtime for services and tooling.</li><li><span class="static-tool-label">UAT deploys</span> — Deploy and verify user-acceptance environments.</li></ul></div></details><details class="static-skill-group"><summary><span class="skill-child-copy"><span>Testing &amp; harness</span><small>6 tools</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>Playwright, jsdom, deterministic fixtures, and contract/API/E2E tests. aria-conductor includes a concurrency harness for approval races.</p><ul class="static-tools"><li><span class="static-tool-label">Playwright</span> — Browser E2E tests for UI flows.</li><li><span class="static-tool-label">jsdom</span> — DOM-level tests for UI modules.</li><li><span class="static-tool-label">Deterministic fixtures</span> — Repeatable test data for E2E and integration.</li><li><span class="static-tool-label">Contract/API/E2E</span> — Contract, API, and end-to-end test coverage.</li><li><span class="static-tool-label">Concurrency test</span> — Reproduces racing approvals under load.</li><li><span class="static-tool-label">aria-conductor harness</span> — Load and concurrency harness for aria-conductor.</li></ul></div></details></div></details><details class="static-skill-item"><summary><span class="skill-symbol symbol-4" aria-hidden="true"><i></i><i></i><i></i></span><span class="skill-child-copy"><span>Background</span><small>Experience &amp; education</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m7 5 5 5-5 5"></path></svg></summary><div class="static-skill-body"><p>OOCL, NTT DATA, Hutchison Ports, InnoNext; BSc Computer Science with Distinction, University of Wollongong (WAM 75.67/100).</p><p class="static-skill-leaf"><span class="static-skill-leaf-label">OOCL</span><span class="static-skill-leaf-meta mono">Senior Technical Analyst · Oct 2021 — present</span> — Design owner of the Agent Control Tower: human decision support, agent execution, human governance; core designer of the job decomposer; Scrum Master and core technical advisor driving CI/CD, clean code, and software-factory delivery for an estate of 30+ services.</p><p class="static-skill-leaf"><span class="static-skill-leaf-label">NTT DATA</span><span class="static-skill-leaf-meta mono">Full Stack Developer · 2021</span> — Full-stack development and system revamp; microservices migration and Jenkins CI/CD.</p><p class="static-skill-leaf"><span class="static-skill-leaf-label">Hutchison Ports</span><span class="static-skill-leaf-meta mono">Programmer, IT Department · 2019 — 2021</span> — Asynchronous microservices for port automation; TensorFlow DQN/RL proof of concept.</p><p class="static-skill-leaf"><span class="static-skill-leaf-label">InnoNext (HK)</span><span class="static-skill-leaf-meta mono">Web Developer, part-time · 2018 — 2019</span> — Web applications with PHP, Spring, and JavaScript.</p><p class="static-skill-leaf"><span class="static-skill-leaf-label">University of Wollongong</span><span class="static-skill-leaf-meta mono">Bachelor of Computer Science with Distinction (WAM 75.67/100) · 2018 — 2019</span> — Bachelor of Computer Science with Distinction (WAM 75.67/100), 2018–2019.</p></div></details></div></div></div></figure></div><dl class="stats"><div><dt>Hands-on delivery</dt><dd>7+ yrs<small>AI, data &amp; production systems</small></dd></div><div><dt>Prototype → Prod</dt><dd>End-to-end<small>rapid build · LLMOps · runbooks</small></dd></div><div><dt>Enterprise scale</dt><dd>30+ svcs<small>32 repos · group transformation</small></dd></div><div><dt>Decision quality</dt><dd>RAG + ML<small>citations · analytics · governance</small></dd></div></dl></div></section><section class="section " id="delivery" aria-labelledby="delivery-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">Solutions Focus</span></div><h2 class="sec-title" id="delivery-title">Rapid executive prototypes matured into reliable production systems.</h2><div class="sec-body"><div class="solutions-pillars"><article class="solutions-pillar"><div class="solutions-pillar-tag mono">Hands-on Delivery &amp; Transformation</div><h3>Built for non-technical operators and enterprise scale.</h3><p>Personally delivered document-review automation, self-service executive briefing workflows, and dynamic operational dashboards that remove manual spreadsheet and PDF triage — while rolling out standardised AI delivery gates across a 30+ service enterprise estate.</p></article><article class="solutions-pillar"><div class="solutions-pillar-tag mono">Rapid Prototype → Production</div><h3>Fast executive prototypes matured into governed services.</h3><p>Validates ambiguous business ideas in days with working data and clear interfaces, challenges prompt-only assumptions early, and hardens winning tools with version control, human-in-the-loop gates, monitoring, rollback, and operational runbooks.</p></article><article class="solutions-pillar"><div class="solutions-pillar-tag mono">AI, Data Engineering &amp; Light ML</div><h3>Deterministic math paired with grounded LLM agents.</h3><p>Combines Python backend services, ETL data reconciliation, RAG (vector search with Milvus plus knowledge graphs), and practical analytics / forecasting models — keeping arithmetic and anomaly detection deterministic while agents synthesise cited insights.</p></article><article class="solutions-pillar"><div class="solutions-pillar-tag mono">Executive Stakeholder Partnership</div><h3>Clear trade-offs and decision-ready interfaces for leadership.</h3><p>Works directly with senior stakeholders, operations, and cybersecurity teams to simplify technical options, surface cost/risk trade-offs, protect sensitive commercial data (OAuth2/OIDC, ABAC, credential proxy), and deliver low-latency insights.</p></article></div><div class="poc-callout"><div class="poc-callout-head"><span class="poc-badge mono"><span class="poc-badge-dot" aria-hidden="true"></span>Interactive Control Tower Prototype · Asset Management &amp; Executive Ops</span><span class="mono poc-meta-note">Synthetic Portfolio Data · Light &amp; Dark Theme</span></div><h3>Control Tower — From Analytics &amp; Gates to Executive Decks</h3><p>An interactive Control Tower workspace demonstrating how custodian PDF statements, market data feeds, and 90-day cash commitments run as governed workflows: deterministic Python models handle reconciliation, Light-ML anomaly quarantine, and cashflow stress forecasting; role-based and quorum gates govern sign-off; and an embedded deck studio compiles editable single-file HTML/PDF executive briefings.</p><div class="poc-flow-strip"><div class="poc-step"><span class="poc-step-num mono">01 · Data Pipeline</span><span class="poc-step-title">PDF &amp; Ledger Reconcile</span><span class="poc-step-sub">Structured extraction with line-level PDF citations.</span></div><div class="poc-step"><span class="poc-step-num mono">02 · Light ML</span><span class="poc-step-title">Feed Anomaly Triage</span><span class="poc-step-sub">Rolling Z-score separates stale vendor feeds from real moves.</span></div><div class="poc-step"><span class="poc-step-num mono">03 · Forecasting</span><span class="poc-step-title">90-Day Runway &amp; What-If</span><span class="poc-step-sub">Interactive stress model for cashflow &amp; commitments.</span></div><div class="poc-step"><span class="poc-step-num mono">04 · Governance</span><span class="poc-step-title">Approval → Executive Deck</span><span class="poc-step-sub">Human sign-off, LLMOps rollback &amp; HTML export.</span></div></div><div class="poc-cta-row"><a class="poc-button" href="https://happyliang12.github.io/cv/ai-solutions-platform/poc/index.html"><span>Launch Interactive Control Tower PoC</span><span aria-hidden="true">→</span></a><span class="mono poc-meta-note">Includes Overview · Decision Gates · 90d Forecast Simulator · Executive Deck Studio</span></div></div></div></div></section><section class="section " id="experience" aria-labelledby="experience-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">Experience</span></div><h2 class="sec-title" id="experience-title">Hands-on AI delivery, data pipelines, and enterprise transformation.</h2><div class="sec-body"><article class="job"><div class="job-meta"><span class="mono">Oct 2021 — present</span><span class="mono">Hong Kong</span></div><div><h3>Senior Technical Analyst <span>— OOCL</span></h3><ul><li>Hands-on builder and design owner of the Agent Control Tower: rapidly prototyped decision-support workflows from ambiguous operational requirements and matured them into production services with dynamic dashboards, human-in-the-loop review gates, active alerts, and live state tracking.</li><li>Implemented and operated MLOps / LLMOps pipelines covering agent packaging, versioned definitions, evaluation playbooks, deployment routing, latency and cost monitoring, and controlled rollback.</li><li>Personally built AI and data automation for both non-technical operators and technical teams: shipped an unstructured document-review agent with relevance filtering, an AI gateway with MCP tool orchestration, and a RAG knowledge system combining vector search (Milvus) and knowledge graphs for accurate, cost-efficient retrieval.</li><li>Built production backend APIs, data pipelines, and reconciliation analytics across Python, Java/Spring Boot, ReactJS, and Kong API gateway (30+ services, 32 repositories); audited cross-system data flows and resolved mapping discrepancies to ensure reporting accuracy.</li><li>Core designer of the distributed job-decomposer and heartbeat dispatch engine over asynchronous messaging, applying queue limits, backpressure, and resource-aware scaling so high-volume data and AI workloads run reliably at scale.</li><li>Led enterprise-wide workflow transformation as Scrum Master and core technical advisor: introduced spec-driven AI delivery with measurable quality gates, automated CI/CD pipelines, and clean-architecture standards across engineering and operations.</li><li>Ensured cloud, security, and operational support readiness on Kubernetes (Rancher) and Docker with Prometheus, Grafana, Elasticsearch, and Metabase: enforced OAuth2/OIDC, ABAC, and a credential proxy for sensitive commercial data alongside runbooks and incident procedures.</li></ul></div></article><article class="job"><div class="job-meta"><span class="mono">2021</span><span class="mono">Hong Kong</span></div><div><h3>Full Stack Developer <span>— NTT DATA</span></h3><ul><li>Delivered full-stack enterprise system modernisation; migrated legacy business workflows into microservices APIs and built automated Jenkins CI/CD deployment pipelines.</li></ul></div></article><article class="job"><div class="job-meta"><span class="mono">2019 — 2021</span><span class="mono">Hong Kong</span></div><div><h3>Programmer, IT Department <span>— Hutchison Ports</span></h3><ul><li>Built high-reliability asynchronous microservices and real-time operator interfaces (Java, Kotlin, ReactJS) in an operationally critical environment with zero tolerance for dispatch errors.</li><li>Prototyped a machine-learning scheduling model using TensorFlow reinforcement learning to evaluate dispatch optimisation strategies against historical operational data.</li></ul></div></article><article class="job"><div class="job-meta"><span class="mono">2018 — 2019</span><span class="mono">Hong Kong</span></div><div><h3>Web Developer, part-time <span>— InnoNext (HK)</span></h3><ul><li>Developed business web applications and data-driven interfaces using Spring, PHP, and JavaScript.</li></ul></div></article><div class="stack-block"><div class="subhead mono">Core skills</div><div class="stack-grid"><div class="stack-item"><div class="mono stack-label">AI, Agents &amp; LLMOps:</div><div class="stack-items"> autonomous and human-in-the-loop agentic workflows, RAG and vector stores (Milvus, knowledge graphs), LangChain, MCP tool orchestration, versioned agent packaging, evaluation playbooks, latency and cost monitoring, and controlled rollback.</div></div><div class="stack-item"><div class="mono stack-label">Python, Data Pipelines &amp; Practical ML:</div><div class="stack-items"> Python for backend services, workflow automation, unstructured document extraction, and reliable ETL pipelines; practical analytics, data reconciliation, forecasting, anomaly detection, and light machine-learning / TensorFlow prototypes.</div></div><div class="stack-item"><div class="mono stack-label">Executive Dashboards &amp; Decision Interfaces:</div><div class="stack-items"> clear, low-latency visualisations, reports, and executive decision tools built with React 19, TypeScript, Metabase, Grafana, and automated single-file executive deck generation (htmlcraft).</div></div><div class="stack-item"><div class="mono stack-label">Backend &amp; Data Engineering:</div><div class="stack-items"> REST APIs, Python, Java 21/Spring Boot, Flask, Kong API gateway, RabbitMQ asynchronous pipelines, distributed task scheduling; PostgreSQL, MariaDB/MySQL, MongoDB, SQLite, SQL analytics, and concurrency-safe state updates.</div></div><div class="stack-item"><div class="mono stack-label">Cloud, DevOps &amp; Commercial Data Security:</div><div class="stack-items"> Kubernetes (Rancher), Docker, AWS, Azure, and Google Cloud; Prometheus, Grafana, Elasticsearch; CI/CD (GitHub Actions, Jenkins), SonarQube, automated E2E testing; OAuth2/OIDC, ABAC, credential proxy, and operational runbooks.</div></div><div class="stack-item"><div class="mono stack-label">Executive Stakeholder &amp; Delivery Leadership:</div><div class="stack-items"> rapid prototyping for leadership, simplifying complex technical ideas, challenging low-ROI assumptions, Scrum Master, and enterprise-wide AI workflow transformation across 30+ services.</div></div></div><p class="stack-practices mono">Rapid prototyping · CI/CD &amp; E2E testing · LLMOps · Scrum Master · Executive stakeholder alignment</p></div><div class="education-block"><div class="subhead mono">Education</div><div class="education-row"><span>Bachelor of Computer Science with Distinction (WAM 75.67/100) — University of Wollongong</span><span class="mono">2019</span></div></div></div></div></section><section class="section " id="analytics" aria-labelledby="analytics-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">Analytics &amp; Light ML</span></div><h2 class="sec-title" id="analytics-title">Deterministic analytics where math matters; cited agents where synthesis matters.</h2><div class="sec-body"><p>Applies practical analytics, deterministic data pipelines, and light machine learning alongside LLMs — keeping numerical forecasting, reconciliation, and anomaly detection explainable in Python and SQL while agents extract documents, correlate external signals, and draft cited recommendations for leadership.</p><div class="analytics-pipeline" role="list" aria-label="Decision pipeline architecture"><div class="analytics-node" role="listitem"><span class="analytics-node-tag mono">Stage 1 · Data Eng</span><strong>Ingest &amp; Reconcile</strong><span>Idempotent API/PDF pipelines, schema checks, and cross-ledger diffing.</span></div><div class="analytics-node" role="listitem"><span class="analytics-node-tag mono">Stage 2 · Python ML</span><strong>Anomaly &amp; Forecast</strong><span>Explainable anomaly filters and 90-day scenario forecast curves.</span></div><div class="analytics-node" role="listitem"><span class="analytics-node-tag mono">Stage 3 · RAG Agent</span><strong>Grounded Synthesis</strong><span>Milvus vector search + knowledge graph with mandatory citations.</span></div><div class="analytics-node" role="listitem"><span class="analytics-node-tag mono">Stage 4 · Executive UI</span><strong>Dashboard &amp; Brief</strong><span>Low-latency views, human sign-off, and automated executive decks.</span></div></div><table class="proof"><caption>Production engineering &amp; analytics principles</caption><thead><tr><th scope="col">Layer</th><th scope="col">How it operates in production</th></tr></thead><tbody><tr><td>1. Multi-source ingestion &amp; structuring</td><td>Extract tables and facts from PDFs, APIs, and internal databases with reliable incremental sync and source citations.</td></tr><tr><td>2. Practical analytics &amp; light ML</td><td>Run explainable Python models — reconciliation diffs, anomaly detection, and scenario forecasts — before any LLM synthesis.</td></tr><tr><td>3. Executive synthesis &amp; human gate</td><td>Deliver low-latency dashboards, interactive what-if scenarios, and one-click executive briefings with human sign-off.</td></tr><tr><td>4. Production LLMOps &amp; runbooks</td><td>Operate under version control, CI/CD tests, cost and latency monitoring, private model routing, rollback controls, and support runbooks.</td></tr></tbody></table></div></div></section><section class="section " id="control-tower" aria-labelledby="control-tower-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">LLMOps &amp; Governance</span></div><h2 class="sec-title" id="control-tower-title">Humans decide, agents execute, governance stays human, operations stay traceable.</h2><div class="sec-body"><p>Design owner of the Agent Control Tower at OOCL — built to turn rapid AI prototypes into safe, supportable enterprise services for decision support and operational automation. Combines dynamic executive dashboards, grounded knowledge retrieval, and human-in-the-loop governance with core LLMOps controls: packaging, versioned definitions, live state tracking, credential proxying for sensitive commercial data, and instant rollback.</p><ul class="caps"><li class="cap"><span>Dynamic executive dashboards</span><span class="mono">Decision-ready · live views</span></li><li class="cap"><span>Human-in-the-loop governance</span><span class="mono">Safe review &amp; audit trail</span></li><li class="cap"><span>RAG &amp; vector knowledge base</span><span class="mono">Milvus + Graph · cited</span></li><li class="cap"><span>LLMOps packaging &amp; rollback</span><span class="mono">Versioned deployments</span></li><li class="cap"><span>Agent evaluation &amp; monitoring</span><span class="mono">Quality, latency &amp; cost</span></li><li class="cap"><span>Active alerts &amp; notifications</span><span class="mono">Exception escalation</span></li><li class="cap"><span>Credential proxy &amp; ABAC</span><span class="mono">Sensitive commercial data</span></li><li class="cap"><span>Dynamic workflow &amp; task queue</span><span class="mono">Backpressure · scalable</span></li><li class="cap"><span>Runbooks &amp; incident readiness</span><span class="mono">Operational support</span></li><li class="cap"><span>Tool orchestration (MCP)</span><span class="mono">Internal &amp; external APIs</span></li></ul><p class="note open-source-note"><span class="mono">Open source</span> · <a href="https://github.com/HappyLiang12/aria-conductor" target="_blank" rel="noopener noreferrer">aria-conductor</a> — aria-conductor is the open-source proof of this architecture: multi-service agent orchestration, human review gates with concurrent-approval safety, versioned knowledge, Docker/OpenSandbox isolation, and automated end-to-end verification.</p></div></div></section><section class="section " id="projects" aria-labelledby="projects-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">Selected Projects</span></div><h2 class="sec-title" id="projects-title">Interactive decision prototype, open-source tooling, and production pipelines.</h2><div class="sec-body"><div class="projects"><article class="project"><div><h3>Control Tower · Asset Management &amp; Executive Ops (Interactive PoC)</h3><div class="meta mono">Interactive Prototype · Practical Analytics + Cited RAG + htmlcraft Decks</div><p>Interactive Control Tower prototype for asset management and executive operations: pairs deterministic Python analytics (custodian PDF-to-SQL reconciliation, rolling statistical anomaly triage, and 90-day cashflow scenario forecasting) with cited RAG synthesis, role-based and quorum human gates, LLMOps rollback controls, and single-file htmlcraft executive slide deck generation.</p><a class="project-link mono" href="https://happyliang12.github.io/cv/ai-solutions-platform/poc/index.html">Launch interactive Control Tower →</a></div></article><article class="project"><div><h3>Agent Control Tower</h3><div class="meta mono">OOCL · Design owner · Production AI Platform</div><p>Design owner of the Agent Control Tower: an enterprise platform maturing rapid AI prototypes into governed production services for human decision support and operational execution — featuring dynamic dashboards, grounded knowledge retrieval, human-in-the-loop gates, active alerts, versioned packaging, and credential-proxied security.</p></div></article><article class="project"><div><h3>aria-conductor</h3><div class="meta mono">MIT · Open source · Multi-service Agent Control Tower</div><p>Designed and built an open-source multi-service control tower: React 19/TypeScript executive and operator dashboard, MCP tool server, relational persistence, and isolated Docker/OpenSandbox execution. Implemented human review gates with concurrent-approval safety, versioned knowledge governance, live activity timelines, and automated end-to-end test suites.</p><a class="project-link mono" href="https://github.com/HappyLiang12/aria-conductor" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></article><article class="project"><div><h3>htmlcraft</h3><div class="meta mono">MIT · Open source · Executive Briefing &amp; Deck Automation</div><p>Open-source TypeScript toolkit and MCP server for automated executive presentations: agents turn structured data and analysis into single-file HTML decks that non-technical stakeholders can edit visually and export directly to PDF or PNG slides.</p><a class="project-link mono" href="https://github.com/HappyLiang12/htmlcraft" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></article><article class="project"><div><h3>Automated Telemetry &amp; Tariff Analytics Pipeline (EV Charge Log)</h3><div class="meta mono">External API Data Pipeline · Cost Attribution Analytics · Self-Service Reporting</div><p>End-to-end external API data pipeline with reliable incremental sync, automated backfill guards, and deterministic time-of-use tariff modelling — delivering automated cost attribution, anomaly checks, and self-service reporting for non-technical end users.</p></div></article></div></div></div></section><section class="section contact" id="contact" aria-labelledby="contact-title"><div class="wrap glass-surface"><div class="sec-meta mono"><span class="sec-label">Contact</span></div><h2 class="sec-title" id="contact-title">Contact details.</h2><div class="sec-body"><p>Prepared for senior AI solutions, executive decision-support, and platform engineering conversations.</p><div class="contact-actions"><a class="text-link primary" href="mailto:laing17573@gmail.com">laing17573@gmail.com</a><a class="text-link" href="tel:+85298520621">+852 98520621</a><a class="text-link" href="https://happyliang12.github.io/cv/ai-solutions-platform/poc/index.html">Interactive PoC ↗</a><a class="text-link" href="https://github.com/HappyLiang12" target="_blank" rel="me noopener noreferrer">GitHub ↗</a><a class="text-link" href="https://www.linkedin.com/in/happy-liang-89a20117a/" target="_blank" rel="me noopener noreferrer">LinkedIn ↗</a><a class="text-link" href="https://happyliang12.github.io/cv/ai-solutions-platform/Happy-Liang-AI-Solutions-CV.pdf" download="">Download CV · PDF</a><a class="text-link" href="https://happyliang12.github.io/cv/ai-solutions-platform/Happy-Liang-AI-Solutions-CV.html" download="">Download CV · HTML</a><a class="text-link" href="https://happyliang12.github.io/cv/ai-solutions-platform/cv.txt">Download CV · txt</a></div></div></div></section></main>
+</body>
+</html>

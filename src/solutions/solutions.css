@@ -1,0 +1,234 @@
+/* Tailored AI Solutions & Platform Engineer view — inherits tokens from ../styles.css */
+
+.solutions-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0 0 32px;
+}
+
+.solutions-pillar {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px 26px;
+  transition: border-color .25s var(--ease), box-shadow .3s var(--ease);
+}
+
+.solutions-pillar:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 12px 28px -22px rgba(22, 23, 26, .18);
+}
+
+.solutions-pillar-tag {
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: .1em;
+  margin: 0 0 10px;
+}
+
+.solutions-pillar h3 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.35;
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.solutions-pillar p {
+  font-size: 14px;
+  line-height: 1.78;
+  color: var(--muted);
+  margin: 0;
+}
+
+.poc-callout {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 28px 30px;
+  box-shadow: 0 18px 42px -32px rgba(22, 23, 26, .2);
+}
+
+.poc-callout-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.poc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: .09em;
+}
+
+.poc-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.poc-callout h3 {
+  font-size: clamp(21px, 2.2vw, 25px);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  line-height: 1.28;
+  margin: 0 0 10px;
+}
+
+.poc-callout > p {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin: 0 0 22px;
+  max-width: 82ch;
+}
+
+.poc-flow-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.poc-step {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 13px 14px;
+}
+
+.poc-step-num {
+  display: block;
+  color: var(--accent);
+  font-size: 9.5px;
+  letter-spacing: .08em;
+  margin-bottom: 5px;
+}
+
+.poc-step-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.poc-step-sub {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.poc-cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.poc-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform .25s var(--ease), opacity .2s;
+}
+
+.poc-button:hover {
+  opacity: .93;
+  transform: translateY(-1px);
+}
+
+.poc-meta-note {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+.analytics-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 26px 0 8px;
+}
+
+.analytics-node {
+  position: relative;
+  padding: 16px 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.analytics-node-tag {
+  color: var(--accent);
+  font-size: 9.5px;
+  letter-spacing: .08em;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.analytics-node strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.analytics-node span {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+@media (max-width: 1280px) {
+  .top-actions a.mode-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .solutions-pillars {
+    grid-template-columns: 1fr;
+  }
+  .poc-flow-strip,
+  .analytics-pipeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .poc-callout {
+    padding: 22px 20px;
+  }
+  .poc-flow-strip,
+  .analytics-pipeline {
+    grid-template-columns: 1fr;
+  }
+}

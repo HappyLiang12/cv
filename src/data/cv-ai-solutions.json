@@ -1,0 +1,262 @@
+{
+  "name": "LIANG Yee Ching (Happy)",
+  "legalName": "LIANG Yee Ching (Happy)",
+  "shortName": "Happy Liang",
+  "role": "AI Solutions & Platform Engineer",
+  "location": "Hong Kong",
+  "siteUrl": "https://happyliang12.github.io/cv/ai-solutions-platform/",
+  "rootCvUrl": "https://happyliang12.github.io/cv/",
+  "contact": {
+    "email": "laing17573@gmail.com",
+    "phone": "+852 98520621",
+    "github": "https://github.com/HappyLiang12",
+    "linkedin": "https://www.linkedin.com/in/happy-liang-89a20117a/"
+  },
+  "summary": "Hands-on AI solutions and platform engineer with 7+ years turning ambiguous business and operational problems into reliable, production-grade decision tools, agentic workflows, and data pipelines. Personally builds automation for both non-technical decision-makers and engineering teams — from rapid executive prototypes to enterprise transformation across 30+ services — combining Python, RAG, practical analytics, cloud infrastructure, and LLMOps governance.",
+  "summaryLong": "Hands-on AI solutions and platform engineer with 7+ years building production AI tools, data pipelines, and mission-critical operational systems. Translates ambiguous executive and operational questions into rapid, decision-ready prototypes, then matures validated tools into governed production services with clear ownership. Personally built AI and data automation for both non-technical operators and technical teams — including document-review workflows, RAG knowledge retrieval, cross-system data reconciliation, practical analytics, and low-latency executive dashboards — while leading enterprise-wide AI delivery transformation across 30+ services. Combines breadth across Python, LLM orchestration, data engineering, light machine learning, and cloud operations with executive stakeholder skills: simplifying technical trade-offs, challenging low-value complexity, and enforcing security, rollback, and runbook standards for sensitive commercial data.",
+  "availability": "",
+  "availabilityNote": "",
+  "metrics": [
+    {
+      "label": "Hands-on delivery",
+      "value": "7+ yrs",
+      "note": "AI, data & production systems"
+    },
+    {
+      "label": "Prototype → Prod",
+      "value": "End-to-end",
+      "note": "rapid build · LLMOps · runbooks"
+    },
+    {
+      "label": "Enterprise scale",
+      "value": "30+ svcs",
+      "note": "32 repos · group transformation"
+    },
+    {
+      "label": "Decision quality",
+      "value": "RAG + ML",
+      "note": "citations · analytics · governance"
+    }
+  ],
+  "pillars": [
+    {
+      "tag": "Hands-on Delivery & Transformation",
+      "title": "Built for non-technical operators and enterprise scale.",
+      "body": "Personally delivered document-review automation, self-service executive briefing workflows, and dynamic operational dashboards that remove manual spreadsheet and PDF triage — while rolling out standardised AI delivery gates across a 30+ service enterprise estate."
+    },
+    {
+      "tag": "Rapid Prototype → Production",
+      "title": "Fast executive prototypes matured into governed services.",
+      "body": "Validates ambiguous business ideas in days with working data and clear interfaces, challenges prompt-only assumptions early, and hardens winning tools with version control, human-in-the-loop gates, monitoring, rollback, and operational runbooks."
+    },
+    {
+      "tag": "AI, Data Engineering & Light ML",
+      "title": "Deterministic math paired with grounded LLM agents.",
+      "body": "Combines Python backend services, ETL data reconciliation, RAG (vector search with Milvus plus knowledge graphs), and practical analytics / forecasting models — keeping arithmetic and anomaly detection deterministic while agents synthesise cited insights."
+    },
+    {
+      "tag": "Executive Stakeholder Partnership",
+      "title": "Clear trade-offs and decision-ready interfaces for leadership.",
+      "body": "Works directly with senior stakeholders, operations, and cybersecurity teams to simplify technical options, surface cost/risk trade-offs, protect sensitive commercial data (OAuth2/OIDC, ABAC, credential proxy), and deliver low-latency insights."
+    }
+  ],
+  "experience": [
+    {
+      "company": "OOCL",
+      "role": "Senior Technical Analyst",
+      "period": "Oct 2021 — present",
+      "location": "Hong Kong",
+      "bullets": [
+        "Hands-on builder and design owner of the Agent Control Tower: rapidly prototyped and matured an enterprise AI decision-support and execution platform featuring dynamic executive dashboards, human-in-the-loop gates, active alerts, versioned definitions, and controlled rollback.",
+        "Personally built production AI and data workflows for non-technical operations and engineering users: an unstructured document-review agent, an AI gateway with MCP tool orchestration, and a RAG knowledge system combining Milvus vector search and knowledge graphs.",
+        "Applied data engineering and reconciliation analytics to operational workflows: built cross-system pipelines across Python and Java services, resolved critical data-mapping discrepancies across operational records, and delivered clear reporting in Metabase, Grafana, and React.",
+        "Led enterprise-level AI transformation across 30+ services (32 repositories): rolled out a spec-driven AI delivery model with structured design, QA, and release quality gates, an agent evaluation playbook, and shared platform libraries.",
+        "Partnered across business stakeholders, cybersecurity, and operations: simplified technical proposals into actionable trade-offs, enforced OAuth2/OIDC, ABAC, and credential-proxy controls for sensitive commercial data, and established operational runbooks and incident processes."
+      ],
+      "cvBullets": [
+        "Hands-on builder and design owner of the Agent Control Tower: rapidly prototyped decision-support workflows from ambiguous operational requirements and matured them into production services with dynamic dashboards, human-in-the-loop review gates, active alerts, and live state tracking.",
+        "Implemented and operated MLOps / LLMOps pipelines covering agent packaging, versioned definitions, evaluation playbooks, deployment routing, latency and cost monitoring, and controlled rollback.",
+        "Personally built AI and data automation for both non-technical operators and technical teams: shipped an unstructured document-review agent with relevance filtering, an AI gateway with MCP tool orchestration, and a RAG knowledge system combining vector search (Milvus) and knowledge graphs for accurate, cost-efficient retrieval.",
+        "Built production backend APIs, data pipelines, and reconciliation analytics across Python, Java/Spring Boot, ReactJS, and Kong API gateway (30+ services, 32 repositories); audited cross-system data flows and resolved mapping discrepancies to ensure reporting accuracy.",
+        "Core designer of the distributed job-decomposer and heartbeat dispatch engine over asynchronous messaging, applying queue limits, backpressure, and resource-aware scaling so high-volume data and AI workloads run reliably at scale.",
+        "Led enterprise-wide workflow transformation as Scrum Master and core technical advisor: introduced spec-driven AI delivery with measurable quality gates, automated CI/CD pipelines, and clean-architecture standards across engineering and operations.",
+        "Ensured cloud, security, and operational support readiness on Kubernetes (Rancher) and Docker with Prometheus, Grafana, Elasticsearch, and Metabase: enforced OAuth2/OIDC, ABAC, and a credential proxy for sensitive commercial data alongside runbooks and incident procedures."
+      ]
+    },
+    {
+      "company": "NTT DATA",
+      "role": "Full Stack Developer",
+      "period": "2021",
+      "location": "Hong Kong",
+      "bullets": [
+        "Delivered full-stack enterprise system modernisation; migrated legacy business workflows into microservices APIs and automated Jenkins CI/CD deployment pipelines."
+      ],
+      "cvBullets": [
+        "Delivered full-stack enterprise system modernisation; migrated legacy business workflows into microservices APIs and built automated Jenkins CI/CD deployment pipelines."
+      ]
+    },
+    {
+      "company": "Hutchison Ports",
+      "role": "Programmer, IT Department",
+      "period": "2019 — 2021",
+      "location": "Hong Kong",
+      "bullets": [
+        "Built high-reliability asynchronous microservices and operator interfaces for real-time terminal operations (zero tolerance for dispatch errors), and prototyped a TensorFlow reinforcement-learning model for operational scheduling."
+      ],
+      "cvBullets": [
+        "Built high-reliability asynchronous microservices and real-time operator interfaces (Java, Kotlin, ReactJS) in an operationally critical environment with zero tolerance for dispatch errors.",
+        "Prototyped a machine-learning scheduling model using TensorFlow reinforcement learning to evaluate dispatch optimisation strategies against historical operational data."
+      ]
+    },
+    {
+      "company": "InnoNext (HK)",
+      "role": "Web Developer, part-time",
+      "period": "2018 — 2019",
+      "location": "Hong Kong",
+      "bullets": [
+        "Developed business web applications and data-driven interfaces using Spring, PHP, and JavaScript."
+      ],
+      "cvBullets": [
+        "Developed business web applications and data-driven interfaces using Spring, PHP, and JavaScript."
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "label": "AI & LLMOps",
+      "items": "Agentic workflows · RAG & vector stores (Milvus) · LangChain · MCP tool orchestration · Packaging, versioning, evaluation & rollback"
+    },
+    {
+      "label": "Python, Data & ML",
+      "items": "Python (backend APIs, ETL, automation) · Document extraction · Practical analytics, forecasting & anomaly detection · TensorFlow · SQL & NoSQL"
+    },
+    {
+      "label": "Executive Interfaces",
+      "items": "Decision dashboards · React 19 · TypeScript · Low-latency streaming UI · Metabase · Grafana · Automated HTML/PDF executive briefings"
+    },
+    {
+      "label": "Cloud, Ops & Security",
+      "items": "Docker · Kubernetes (Rancher) · AWS / Azure / Google Cloud · CI/CD (GitHub Actions, Jenkins) · OAuth2/OIDC · ABAC · Java / Spring Boot"
+    }
+  ],
+  "coreSkills": [
+    "AI, Agents & LLMOps: autonomous and human-in-the-loop agentic workflows, RAG and vector stores (Milvus, knowledge graphs), LangChain, MCP tool orchestration, versioned agent packaging, evaluation playbooks, latency and cost monitoring, and controlled rollback.",
+    "Python, Data Pipelines & Practical ML: Python for backend services, workflow automation, unstructured document extraction, and reliable ETL pipelines; practical analytics, data reconciliation, forecasting, anomaly detection, and light machine-learning / TensorFlow prototypes.",
+    "Executive Dashboards & Decision Interfaces: clear, low-latency visualisations, reports, and executive decision tools built with React 19, TypeScript, Metabase, Grafana, and automated single-file executive deck generation (htmlcraft).",
+    "Backend & Data Engineering: REST APIs, Python, Java 21/Spring Boot, Flask, Kong API gateway, RabbitMQ asynchronous pipelines, distributed task scheduling; PostgreSQL, MariaDB/MySQL, MongoDB, SQLite, SQL analytics, and concurrency-safe state updates.",
+    "Cloud, DevOps & Commercial Data Security: Kubernetes (Rancher), Docker, AWS, Azure, and Google Cloud; Prometheus, Grafana, Elasticsearch; CI/CD (GitHub Actions, Jenkins), SonarQube, automated E2E testing; OAuth2/OIDC, ABAC, credential proxy, and operational runbooks.",
+    "Executive Stakeholder & Delivery Leadership: rapid prototyping for leadership, simplifying complex technical ideas, challenging low-ROI assumptions, Scrum Master, and enterprise-wide AI workflow transformation across 30+ services."
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science with Distinction (WAM 75.67/100)",
+      "school": "University of Wollongong",
+      "period": "2019"
+    }
+  ],
+  "controlTower": {
+    "intro": "Design owner of the Agent Control Tower at OOCL — built to turn rapid AI prototypes into safe, supportable enterprise services for decision support and operational automation. Combines dynamic executive dashboards, grounded knowledge retrieval, and human-in-the-loop governance with core LLMOps controls: packaging, versioned definitions, live state tracking, credential proxying for sensitive commercial data, and instant rollback.",
+    "openSource": "aria-conductor is the open-source proof of this architecture: multi-service agent orchestration, human review gates with concurrent-approval safety, versioned knowledge, Docker/OpenSandbox isolation, and automated end-to-end verification.",
+    "capabilities": [
+      {
+        "name": "Dynamic executive dashboards",
+        "meta": "Decision-ready · live views"
+      },
+      {
+        "name": "Human-in-the-loop governance",
+        "meta": "Safe review & audit trail"
+      },
+      {
+        "name": "RAG & vector knowledge base",
+        "meta": "Milvus + Graph · cited"
+      },
+      {
+        "name": "LLMOps packaging & rollback",
+        "meta": "Versioned deployments"
+      },
+      {
+        "name": "Agent evaluation & monitoring",
+        "meta": "Quality, latency & cost"
+      },
+      {
+        "name": "Active alerts & notifications",
+        "meta": "Exception escalation"
+      },
+      {
+        "name": "Credential proxy & ABAC",
+        "meta": "Sensitive commercial data"
+      },
+      {
+        "name": "Dynamic workflow & task queue",
+        "meta": "Backpressure · scalable"
+      },
+      {
+        "name": "Runbooks & incident readiness",
+        "meta": "Operational support"
+      },
+      {
+        "name": "Tool orchestration (MCP)",
+        "meta": "Internal & external APIs"
+      }
+    ]
+  },
+  "analyticsBridge": {
+    "body": "Applies practical analytics, deterministic data pipelines, and light machine learning alongside LLMs — keeping numerical forecasting, reconciliation, and anomaly detection explainable in Python and SQL while agents extract documents, correlate external signals, and draft cited recommendations for leadership.",
+    "stages": [
+      {
+        "area": "1. Multi-source ingestion & structuring",
+        "detail": "Extract tables and facts from PDFs, APIs, and internal databases with reliable incremental sync and source citations."
+      },
+      {
+        "area": "2. Practical analytics & light ML",
+        "detail": "Run explainable Python models — reconciliation diffs, anomaly detection, and scenario forecasts — before any LLM synthesis."
+      },
+      {
+        "area": "3. Executive synthesis & human gate",
+        "detail": "Deliver low-latency dashboards, interactive what-if scenarios, and one-click executive briefings with human sign-off."
+      },
+      {
+        "area": "4. Production LLMOps & runbooks",
+        "detail": "Operate under version control, CI/CD tests, cost and latency monitoring, private model routing, rollback controls, and support runbooks."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Control Tower · Asset Management & Executive Ops (Interactive PoC)",
+      "meta": "Interactive Prototype · Practical Analytics + Cited RAG + htmlcraft Decks",
+      "description": "Interactive Control Tower prototype tailored for asset management and executive operations: combines custodian PDF-to-SQL reconciliation, Light-ML data-feed anomaly circuit breakers, an interactive 90-day cashflow runway simulator, role-based and quorum human gates, and an embedded htmlcraft executive slide deck studio.",
+      "cvDescription": "Interactive Control Tower prototype for asset management and executive operations: pairs deterministic Python analytics (custodian PDF-to-SQL reconciliation, rolling statistical anomaly triage, and 90-day cashflow scenario forecasting) with cited RAG synthesis, role-based and quorum human gates, LLMOps rollback controls, and single-file htmlcraft executive slide deck generation.",
+      "url": "./poc/",
+      "linkLabel": "Launch interactive Control Tower →"
+    },
+    {
+      "name": "Agent Control Tower",
+      "meta": "OOCL · Design owner · Production AI Platform",
+      "description": "Enterprise platform maturing rapid AI prototypes into governed production services: dynamic decision dashboards, RAG knowledge retrieval, human-in-the-loop controls, active exception alerts, credential proxy for sensitive data, and end-to-end LLMOps lifecycle management.",
+      "cvDescription": "Design owner of the Agent Control Tower: an enterprise platform maturing rapid AI prototypes into governed production services for human decision support and operational execution — featuring dynamic dashboards, grounded knowledge retrieval, human-in-the-loop gates, active alerts, versioned packaging, and credential-proxied security.",
+      "url": ""
+    },
+    {
+      "name": "aria-conductor",
+      "meta": "MIT · Open source · Multi-service Agent Control Tower",
+      "description": "Open-source control tower (Java/Spring Boot services, React 19/TypeScript dashboard, MCP server, Docker/OpenSandbox isolation). Implements human review gates with concurrent-approval protection, versioned knowledge governance, live run timelines, and automated E2E verification.",
+      "cvDescription": "Designed and built an open-source multi-service control tower: React 19/TypeScript executive and operator dashboard, MCP tool server, relational persistence, and isolated Docker/OpenSandbox execution. Implemented human review gates with concurrent-approval safety, versioned knowledge governance, live activity timelines, and automated end-to-end test suites.",
+      "url": "https://github.com/HappyLiang12/aria-conductor"
+    },
+    {
+      "name": "htmlcraft",
+      "meta": "MIT · Open source · Executive Briefing & Deck Automation",
+      "description": "Open-source TypeScript toolkit and MCP server turning AI analysis into executive-ready single-file HTML/PDF presentations. Agents generate structured narrative decks from data; executives or analysts refine copy visually and export standalone PDF or HTML with zero build steps.",
+      "cvDescription": "Open-source TypeScript toolkit and MCP server for automated executive presentations: agents turn structured data and analysis into single-file HTML decks that non-technical stakeholders can edit visually and export directly to PDF or PNG slides.",
+      "url": "https://github.com/HappyLiang12/htmlcraft"
+    },
+    {
+      "name": "Automated Telemetry & Tariff Analytics Pipeline (EV Charge Log)",
+      "meta": "External API Data Pipeline · Cost Attribution Analytics · Self-Service Reporting",
+      "description": "Production data pipeline ingesting external Fleet API telemetry with incremental sync, automated backfill guards, and deterministic time-of-use tariff analytics — delivering zero-maintenance cost attribution and discrepancy alerts into self-service dashboards for non-technical users.",
+      "cvDescription": "End-to-end external API data pipeline with reliable incremental sync, automated backfill guards, and deterministic time-of-use tariff modelling — delivering automated cost attribution, anomaly checks, and self-service reporting for non-technical end users.",
+      "url": ""
+    }
+  ]
+}

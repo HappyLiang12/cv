@@ -1,0 +1,64 @@
+LIANG Yee Ching (Happy)
+AI Solutions & Platform Engineer — Hong Kong
+laing17573@gmail.com
+Phone: +852 98520621
+Profile & Interactive PoC: https://happyliang12.github.io/cv/ai-solutions-platform/
+LinkedIn: https://www.linkedin.com/in/happy-liang-89a20117a/
+GitHub: https://github.com/HappyLiang12
+
+SUMMARY
+Hands-on AI solutions and platform engineer with 7+ years building production AI tools, data pipelines, and mission-critical operational systems. Translates ambiguous executive and operational questions into rapid, decision-ready prototypes, then matures validated tools into governed production services with clear ownership. Personally built AI and data automation for both non-technical operators and technical teams — including document-review workflows, RAG knowledge retrieval, cross-system data reconciliation, practical analytics, and low-latency executive dashboards — while leading enterprise-wide AI delivery transformation across 30+ services. Combines breadth across Python, LLM orchestration, data engineering, light machine learning, and cloud operations with executive stakeholder skills: simplifying technical trade-offs, challenging low-value complexity, and enforcing security, rollback, and runbook standards for sensitive commercial data.
+
+CORE SKILLS
+- AI, Agents & LLMOps: autonomous and human-in-the-loop agentic workflows, RAG and vector stores (Milvus, knowledge graphs), LangChain, MCP tool orchestration, versioned agent packaging, evaluation playbooks, latency and cost monitoring, and controlled rollback.
+- Python, Data Pipelines & Practical ML: Python for backend services, workflow automation, unstructured document extraction, and reliable ETL pipelines; practical analytics, data reconciliation, forecasting, anomaly detection, and light machine-learning / TensorFlow prototypes.
+- Executive Dashboards & Decision Interfaces: clear, low-latency visualisations, reports, and executive decision tools built with React 19, TypeScript, Metabase, Grafana, and automated single-file executive deck generation (htmlcraft).
+- Backend & Data Engineering: REST APIs, Python, Java 21/Spring Boot, Flask, Kong API gateway, RabbitMQ asynchronous pipelines, distributed task scheduling; PostgreSQL, MariaDB/MySQL, MongoDB, SQLite, SQL analytics, and concurrency-safe state updates.
+- Cloud, DevOps & Commercial Data Security: Kubernetes (Rancher), Docker, AWS, Azure, and Google Cloud; Prometheus, Grafana, Elasticsearch; CI/CD (GitHub Actions, Jenkins), SonarQube, automated E2E testing; OAuth2/OIDC, ABAC, credential proxy, and operational runbooks.
+- Executive Stakeholder & Delivery Leadership: rapid prototyping for leadership, simplifying complex technical ideas, challenging low-ROI assumptions, Scrum Master, and enterprise-wide AI workflow transformation across 30+ services.
+
+EXPERIENCE
+OOCL — Senior Technical Analyst
+Hong Kong | Oct 2021 — present
+  - Hands-on builder and design owner of the Agent Control Tower: rapidly prototyped decision-support workflows from ambiguous operational requirements and matured them into production services with dynamic dashboards, human-in-the-loop review gates, active alerts, and live state tracking.
+  - Implemented and operated MLOps / LLMOps pipelines covering agent packaging, versioned definitions, evaluation playbooks, deployment routing, latency and cost monitoring, and controlled rollback.
+  - Personally built AI and data automation for both non-technical operators and technical teams: shipped an unstructured document-review agent with relevance filtering, an AI gateway with MCP tool orchestration, and a RAG knowledge system combining vector search (Milvus) and knowledge graphs for accurate, cost-efficient retrieval.
+  - Built production backend APIs, data pipelines, and reconciliation analytics across Python, Java/Spring Boot, ReactJS, and Kong API gateway (30+ services, 32 repositories); audited cross-system data flows and resolved mapping discrepancies to ensure reporting accuracy.
+  - Core designer of the distributed job-decomposer and heartbeat dispatch engine over asynchronous messaging, applying queue limits, backpressure, and resource-aware scaling so high-volume data and AI workloads run reliably at scale.
+  - Led enterprise-wide workflow transformation as Scrum Master and core technical advisor: introduced spec-driven AI delivery with measurable quality gates, automated CI/CD pipelines, and clean-architecture standards across engineering and operations.
+  - Ensured cloud, security, and operational support readiness on Kubernetes (Rancher) and Docker with Prometheus, Grafana, Elasticsearch, and Metabase: enforced OAuth2/OIDC, ABAC, and a credential proxy for sensitive commercial data alongside runbooks and incident procedures.
+
+NTT DATA — Full Stack Developer
+Hong Kong | 2021
+  - Delivered full-stack enterprise system modernisation; migrated legacy business workflows into microservices APIs and built automated Jenkins CI/CD deployment pipelines.
+
+Hutchison Ports — Programmer, IT Department
+Hong Kong | 2019 — 2021
+  - Built high-reliability asynchronous microservices and real-time operator interfaces (Java, Kotlin, ReactJS) in an operationally critical environment with zero tolerance for dispatch errors.
+  - Prototyped a machine-learning scheduling model using TensorFlow reinforcement learning to evaluate dispatch optimisation strategies against historical operational data.
+
+InnoNext (HK) — Web Developer, part-time
+Hong Kong | 2018 — 2019
+  - Developed business web applications and data-driven interfaces using Spring, PHP, and JavaScript.
+
+SELECTED PROJECTS
+Control Tower · Asset Management & Executive Ops (Interactive PoC) (Interactive Prototype · Practical Analytics + Cited RAG + htmlcraft Decks)
+https://happyliang12.github.io/cv/ai-solutions-platform/poc/
+Interactive Control Tower prototype for asset management and executive operations: pairs deterministic Python analytics (custodian PDF-to-SQL reconciliation, rolling statistical anomaly triage, and 90-day cashflow scenario forecasting) with cited RAG synthesis, role-based and quorum human gates, LLMOps rollback controls, and single-file htmlcraft executive slide deck generation.
+
+Agent Control Tower (OOCL · Design owner · Production AI Platform)
+Design owner of the Agent Control Tower: an enterprise platform maturing rapid AI prototypes into governed production services for human decision support and operational execution — featuring dynamic dashboards, grounded knowledge retrieval, human-in-the-loop gates, active alerts, versioned packaging, and credential-proxied security.
+
+aria-conductor (MIT · Open source · Multi-service Agent Control Tower)
+https://github.com/HappyLiang12/aria-conductor
+Designed and built an open-source multi-service control tower: React 19/TypeScript executive and operator dashboard, MCP tool server, relational persistence, and isolated Docker/OpenSandbox execution. Implemented human review gates with concurrent-approval safety, versioned knowledge governance, live activity timelines, and automated end-to-end test suites.
+
+htmlcraft (MIT · Open source · Executive Briefing & Deck Automation)
+https://github.com/HappyLiang12/htmlcraft
+Open-source TypeScript toolkit and MCP server for automated executive presentations: agents turn structured data and analysis into single-file HTML decks that non-technical stakeholders can edit visually and export directly to PDF or PNG slides.
+
+Automated Telemetry & Tariff Analytics Pipeline (EV Charge Log) (External API Data Pipeline · Cost Attribution Analytics · Self-Service Reporting)
+End-to-end external API data pipeline with reliable incremental sync, automated backfill guards, and deterministic time-of-use tariff modelling — delivering automated cost attribution, anomaly checks, and self-service reporting for non-technical end users.
+
+EDUCATION
+Bachelor of Computer Science with Distinction (WAM 75.67/100) — University of Wollongong (2019)
