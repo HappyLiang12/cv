@@ -36,13 +36,13 @@ const evaluate = async expression => {
   return result.result.value;
 };
 
-const ALLOW = /\b(Control Tower|EOD|Light-ML|Light ML|ML|Z-Score|IQR|RAG|MCP|A2A|AG-UI|SSE|SQL|Python|Java|React|HTML|PDF|CSV|API|LLM|AI|KPI|SLA|VPC|CRM|GitHub|Happy Liang|USD|DECK-\d+|WF-[A-Z]+|D-[A-Z]+-\d+|AL-[A-Z]+-\d+|KB-\d+|BRF-\d+|ST-\d+|R-\d+|SK-[A-Z]+|P-[A-Z]+|ML-\d+|v\d+(?:\.\d+)*|[A-Za-z_]+_[A-Za-z_0-9]+|[A-Za-z_]+\.(?:pdf|md|json|html)|p\.\d+|#?[A-Z]{2,}-\d+|deck\.[a-z_]+)\b/g;
+const ALLOW = /\b(Control Tower|EOD|Light-ML|Light ML|ML|Z-Score|IQR|RAG|MCP|A2A|AG-UI|SSE|SQL|Python|Java|React|HTML|PDF|CSV|API|LLM|AI|KPI|SLA|VPC|CRM|GitHub|Happy Liang|USD|PRES-\d+|WF-[A-Z]+|D-[A-Z]+-\d+|AL-[A-Z]+-\d+|KB-\d+|BRF-\d+|ST-\d+|R-\d+|SK-[A-Z]+|P-[A-Z]+|ML-\d+|v\d+(?:\.\d+)*|[A-Za-z_]+_[A-Za-z_0-9]+|[A-Za-z_]+\.(?:pdf|md|json|html)|p\.\d+|#?[A-Z]{2,}-\d+|presentation\.[a-z_]+)\b/g;
 const englishSentences = `(() => {
   const out = new Set();
   const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (w.nextNode()) {
     const p = w.currentNode.parentElement;
-    if (p && p.closest('script,style,code,pre')) continue;
+    if (p && p.closest('script,style,textarea,code,pre')) continue;
     const t = w.currentNode.nodeValue.trim();
     if (!t || !/[A-Za-z]{4,}/.test(t)) continue;
     const stripped = t.replace(${ALLOW}, '').replace(/[\\d\\s.,%$€£:;()\\-–—\\/→←↗+<>=·|&]/g, ' ');
@@ -78,7 +78,19 @@ for (const lang of ['hant', 'hans']) {
     ['main-agent', `openMainAgent('ask')`],
     ['notifications', `toggleNotifPanel()`],
     ['report-builder', `openReportBuilder()`],
-    ['wizard', `openWizard()`]
+    ['wizard-create', `openWizard()`],
+    ['wizard-work', `openWizard(); wizSet('name','Reconciliation Agent'); wizNext()`],
+    ['wizard-capabilities', `openWizard(); wizSet('name','Reconciliation Agent'); wizNext(); wizNext()`],
+    ['wizard-edit', `openWizard('edit','recon-agent')`],
+    ['workflow-editor', `openWorkflowEditor()`],
+    ['workflow-editor-gate', `openWorkflowEditor(); wfStageChange(0,'executor','gate')`],
+    ['skill-editor-create', `openSkillEditor()`],
+    ['skill-editor-edit', `openSkillEditor('SK-RECON')`],
+    ['tool-editor-create', `openToolEditor()`],
+    ['tool-editor-edit', `openToolEditor('query_ops_ledger')`],
+    ['policy-editor-create', `openPolicyEditor()`],
+    ['policy-editor-edit', `openPolicyEditor('P-SEQ')`],
+    ['policy-editor-auto', `openPolicyEditor('P-AUTO')`]
   ];
   for (const [name, action] of states) {
     await evaluate(`(() => { try { ${action} } catch (e) {} })()`);
